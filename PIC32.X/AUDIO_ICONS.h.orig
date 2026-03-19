@@ -1,0 +1,22 @@
+#ifndef AUDIO_ICONS_H
+#define AUDIO_ICONS_H
+
+static void AUDIO_DrawLabelIcon(unsigned int x,unsigned int y,unsigned int bg,const unsigned char *label)
+{
+    UI_FillRect(x,y,30u,30u,White);
+    UI_DrawFrame(x,y,30u,30u,Dark_Grey);
+    UI_FillRect(x+2u,y+2u,26u,7u,bg);
+    UI_Text(label,x+4u,y+11u,1u,White,Black);
+}
+
+static void WAVicon(unsigned int x,unsigned int y)
+{
+    AUDIO_DrawLabelIcon(x,y,0x07E0u,(const unsigned char *)"WAV");
+}
+
+static void MP3icon(unsigned int x,unsigned int y)
+{
+    AUDIO_DrawLabelIcon(x,y,0xF800u,(const unsigned char *)"MP3");
+}
+
+#endif

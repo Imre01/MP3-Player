@@ -1,0 +1,2825 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+                              build/default/production/newmain.o (__udivdi3)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_bootstrap_exception_handler)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_on_reset)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_on_bootstrap)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_nmi_handler)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (__pic32_data_init)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (__pic32_init_cache)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (__pic32_tlb_init_ebi_sqi)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_general_exception_context)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_cache_err_exception_context)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+                              C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o (_simple_tlb_refill_exception_context)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+                              C:\Users\DR\AppData\Local\Temp\ccU3eavK.o (_DefaultInterrupt)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+                              c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o) (_general_exception_handler)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+                              c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o) (_cache_err_exception_handler)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+                              c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o) (_simple_tlb_refill_exception_handler)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+                              build/default/production/newmain.o (memcpy)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+                              build/default/production/newmain.o (memmove)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+                              build/default/production/newmain.o (memset)
+
+Allocating common symbols
+Common symbol       size              file
+
+buffer              0x201             build/default/production/newmain.o
+buff2               0xf               build/default/production/newmain.o
+Filename_Table      0x32              build/default/production/newmain.o
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+                              (__dinit_clear_needed)
+c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+                              (__dinit_copy_needed)
+
+Microchip PIC32 Memory-Usage Report
+
+kseg0 Program-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.simple_tlb_refill_excp 0x9d000000           0x10          16   
+.text.general_exception 0x9d000010           0xdc         220   
+.rodata                 0x9d0000ec           0x14          20  Read-only const 
+.cache_err_excpt        0x9d000100           0x10          16   
+.text.memmove           0x9d000110           0x68         104   
+.text._on_reset         0x9d000178            0x8           8   
+.app_excpt              0x9d000180           0x10          16  General-Exception 
+.text.main_entry        0x9d000190           0x54          84   
+.MIPS.abiflags          0x9d0001e8           0x18          24   
+.vectors                0x9d000200           0x50          80   
+.text                   0x9d000250        0x26bb8      158648  App's exec code 
+.rodata                 0x9d026e08        0x13af8       80632  Read-only const 
+.dinit                  0x9d03a900          0x4b0        1200   
+.text                   0x9d03adb0          0x3bc         956  App's exec code 
+.text._cache_err_except 0x9d03b16c           0xd8         216   
+.text.simple_tlb_refill 0x9d03b244           0xd8         216   
+.tlb.__pic32_tlb_init_e 0x9d03b31c           0xbc         188   
+.text                   0x9d03b3d8           0x7c         124  App's exec code 
+.text._bootstrap_except 0x9d03b454           0x48          72   
+.text._general_exceptio 0x9d03b49c           0x48          72   
+.text._cache_err_except 0x9d03b4e4           0x48          72   
+.text._simple_tlb_refil 0x9d03b52c           0x48          72   
+.text                   0x9d03b574           0x44          68  App's exec code 
+.text.memcpy            0x9d03b5b8           0x2c          44   
+.text.memset            0x9d03b5e4           0x28          40   
+.text                   0x9d03b60c           0x20          32  App's exec code 
+.text                   0x9d03b62c           0x30          48  App's exec code 
+.text._on_bootstrap     0x9d03b65c            0x8           8   
+      Total kseg0_program_mem used  :     0x3b660      243296  11.6% of 0x200000
+
+kseg0 Boot-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+         Total kseg0_boot_mem used  :           0           0  
+
+kseg1 Boot-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.reset                  0xbfc00000          0x198         408  Reset handler 
+.bev_excpt              0xbfc00380           0x10          16  BEV-Exception 
+         Total kseg1_boot_mem used  :       0x1a8         424  36.8% of 0x480
+        --------------------------------------------------------------------------
+         Total Program Memory used  :     0x3b808      243720  11.6% of 0x200480
+        --------------------------------------------------------------------------
+
+
+Data-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.sdata                  0x80000000           0xc4         196  Small init data 
+.sbss                   0x800000c4          0x15c         348  Small uninit data 
+.bss                    0x80000220          0x248         584  Uninitialized data 
+.bss                    0x80007670        0x708f0      461040  Uninitialized data 
+         Total kseg0/kseg1 data_mem used  :     0x70d58      462168  88.2% of 0x80000
+        --------------------------------------------------------------------------
+            Total Data Memory used  :     0x70d58      462168  88.2% of 0x80000
+        --------------------------------------------------------------------------
+
+
+Dynamic Data-Memory Reservation
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+heap                    0x80077f68         0x1000        4096  Reserved for heap 
+stack                   0x80078f80         0x7078       28792  Reserved for stack 
+
+        --------------------------------------------------------------------------
+
+Note: Microchip PIC32 Memory-Usage Report By Module might not be accurate when used in conjunction with LTO!
+Microchip PIC32 Memory-Usage Report By Module
+
+        text        data         bss         dec         hex    basename                                         filename
+--------------------------------------------------------------------------------
+      239308         160      491148      730616       b25f8    newmain.o                                    build/default/production/newmain.o
+        1200           0           0        1200         4b0    data_init                                    data_init
+         956           0           0         956         3bc    _udivdi3.o                                   libgcc.a
+           0         780           0         780         30c    vector_offset_init.o                         c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+         536          36           0         572         23c    pic32_init_cache.o                           libpic32.a
+         556           0           0         556         22c    ccmGlvQ0.o                                   C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+         220           0           0         220          dc    general-exception.o                          libpic32.a
+         216           0           0         216          d8    simple-tlb-refill-exception.o                libpic32.a
+         216           0           0         216          d8    cache-err-exception.o                        libpic32.a
+         188           0           0         188          bc    pic32_init_tlb_ebi_sqi.o                     libpic32.a
+         144           0           0         144          90    pic32_data_init_core.o                       libpic32.a
+         104           0           0         104          68    memmove.o                                    libc-size-musl.a
+          72           0           0          72          48    defaultinterrupt.o                           libpic32.a
+          72           0           0          72          48    default-general-exception-handler.o          libpic32.a
+          72           0           0          72          48    default-cache-err-exception-handler.o        libpic32.a
+          72           0           0          72          48    default-bootstrap-exception-handler.o        libpic32.a
+          72           0           0          72          48    default-simple-tlb-refill-exception-handler.olibpic32.a
+          68           0           0          68          44    debug-exception-return.o                     c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+          68           0           0          68          44    pic32_software_reset.o                       c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+          44           0           0          44          2c    memcpy.o                                     libc-size-musl.a
+          40           0           0          40          28    memset.o                                     libc-size-musl.a
+          32           0           0          32          20    pic32_data_init_copy.o                       libpic32.a
+          24           0           0          24          18    pic32_data_init_clear.o                      libpic32.a
+          24           0           0          24          18    default-nmi-handler.o                        libpic32.a
+           8           0           0           8           8    default-on-bootstrap.o                       libpic32.a
+           8           0           0           8           8    default-on-reset.o                           libpic32.a
+          96           0           0          96          60    misc                                         misc
+           0           0           0           8           8    padding                                      padding
+--------------------------------------------------------------------------------
+      244416         976      491148      736548       b3d24    dist/default/production/PIC32.X.production.elf
+
+
+Discarded input sections
+
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+ .xc_stack_usage
+                0x0000000000000000       0x1d c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+ .reginfo       0x0000000000000000       0x18 build/default/production/newmain.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 build/default/production/newmain.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+ .discard       0x0000000000000000        0x4 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+ .discard       0x0000000000000000        0x4 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+ .xc_stack_usage
+                0x0000000000000000       0x24 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .xc_stack_usage
+                0x0000000000000000       0x17 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .xc_stack_usage
+                0x0000000000000000       0x2a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .xc_stack_usage
+                0x0000000000000000       0x17 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .xc_stack_usage
+                0x0000000000000000       0x1b c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+ .xc_stack_usage
+                0x0000000000000000       0x1a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+ .xc_stack_usage
+                0x0000000000000000       0x41 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .xc_stack_usage
+                0x0000000000000000       0x5a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+ .xc_stack_usage
+                0x0000000000000000       0x26 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+ .xc_stack_usage
+                0x0000000000000000       0x28 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+ .xc_stack_usage
+                0x0000000000000000       0x2a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+ .xc_stack_usage
+                0x0000000000000000       0x32 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .xc_stack_usage
+                0x0000000000000000       0x1f c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .xc_stack_usage
+                0x0000000000000000       0x28 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .xc_stack_usage
+                0x0000000000000000       0x2a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .xc_stack_usage
+                0x0000000000000000       0x32 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .xc_stack_usage
+                0x0000000000000000       0x14 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .xc_stack_usage
+                0x0000000000000000       0x15 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .xc_stack_usage
+                0x0000000000000000       0x14 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+ .xc_stack_usage
+                0x0000000000000000       0x1b c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+ .MIPS.abiflags
+                0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+ .xc_stack_usage.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+ .xc_stack_usage
+                0x0000000000000000       0x1a c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+kseg0_program_mem 0x000000009d000000 0x0000000000200000 xr
+kseg0_boot_mem   0x000000009fc004b0 0x0000000000000000
+kseg1_boot_mem   0x00000000bfc00000 0x0000000000000480
+kseg1_boot_mem_4B0 0x00000000bfc004b0 0x000000000000fa50
+config_BFC0FF40  0x00000000bfc0ff40 0x0000000000000004
+config_BFC0FF44  0x00000000bfc0ff44 0x0000000000000004
+config_BFC0FF48  0x00000000bfc0ff48 0x0000000000000004
+config_BFC0FF4C  0x00000000bfc0ff4c 0x0000000000000004
+config_BFC0FF50  0x00000000bfc0ff50 0x0000000000000004
+config_BFC0FF54  0x00000000bfc0ff54 0x0000000000000004
+config_BFC0FF58  0x00000000bfc0ff58 0x0000000000000004
+config_BFC0FF5C  0x00000000bfc0ff5c 0x0000000000000004
+config_BFC0FF60  0x00000000bfc0ff60 0x0000000000000004
+config_BFC0FF64  0x00000000bfc0ff64 0x0000000000000004
+config_BFC0FF68  0x00000000bfc0ff68 0x0000000000000004
+config_BFC0FF6C  0x00000000bfc0ff6c 0x0000000000000004
+config_BFC0FF70  0x00000000bfc0ff70 0x0000000000000004
+config_BFC0FF74  0x00000000bfc0ff74 0x0000000000000004
+config_BFC0FF78  0x00000000bfc0ff78 0x0000000000000004
+config_BFC0FF7C  0x00000000bfc0ff7c 0x0000000000000004
+config_BFC0FFC0  0x00000000bfc0ffc0 0x0000000000000004
+config_BFC0FFC4  0x00000000bfc0ffc4 0x0000000000000004
+config_BFC0FFC8  0x00000000bfc0ffc8 0x0000000000000004
+config_BFC0FFCC  0x00000000bfc0ffcc 0x0000000000000004
+config_BFC0FFD0  0x00000000bfc0ffd0 0x0000000000000004
+config_BFC0FFD4  0x00000000bfc0ffd4 0x0000000000000004
+config_BFC0FFD8  0x00000000bfc0ffd8 0x0000000000000004
+config_BFC0FFDC  0x00000000bfc0ffdc 0x0000000000000004
+config_BFC0FFE0  0x00000000bfc0ffe0 0x0000000000000004
+config_BFC0FFE4  0x00000000bfc0ffe4 0x0000000000000004
+config_BFC0FFE8  0x00000000bfc0ffe8 0x0000000000000004
+config_BFC0FFEC  0x00000000bfc0ffec 0x0000000000000004
+config_BFC0FFF0  0x00000000bfc0fff0 0x0000000000000004
+config_BFC0FFF4  0x00000000bfc0fff4 0x0000000000000004
+config_BFC0FFF8  0x00000000bfc0fff8 0x0000000000000004
+config_BFC0FFFC  0x00000000bfc0fffc 0x0000000000000004
+lowerbootaliaslastpage 0x00000000bfc10000 0x0000000000004000
+upperbootalias   0x00000000bfc20000 0x000000000000ff00
+config_BFC2FF40  0x00000000bfc2ff40 0x0000000000000004
+config_BFC2FF44  0x00000000bfc2ff44 0x0000000000000004
+config_BFC2FF48  0x00000000bfc2ff48 0x0000000000000004
+config_BFC2FF4C  0x00000000bfc2ff4c 0x0000000000000004
+config_BFC2FF50  0x00000000bfc2ff50 0x0000000000000004
+config_BFC2FF54  0x00000000bfc2ff54 0x0000000000000004
+config_BFC2FF58  0x00000000bfc2ff58 0x0000000000000004
+config_BFC2FF5C  0x00000000bfc2ff5c 0x0000000000000004
+config_BFC2FF60  0x00000000bfc2ff60 0x0000000000000004
+config_BFC2FF64  0x00000000bfc2ff64 0x0000000000000004
+config_BFC2FF68  0x00000000bfc2ff68 0x0000000000000004
+config_BFC2FF6C  0x00000000bfc2ff6c 0x0000000000000004
+config_BFC2FF70  0x00000000bfc2ff70 0x0000000000000004
+config_BFC2FF74  0x00000000bfc2ff74 0x0000000000000004
+config_BFC2FF78  0x00000000bfc2ff78 0x0000000000000004
+config_BFC2FF7C  0x00000000bfc2ff7c 0x0000000000000004
+config_BFC2FFC0  0x00000000bfc2ffc0 0x0000000000000004
+config_BFC2FFC4  0x00000000bfc2ffc4 0x0000000000000004
+config_BFC2FFC8  0x00000000bfc2ffc8 0x0000000000000004
+config_BFC2FFCC  0x00000000bfc2ffcc 0x0000000000000004
+config_BFC2FFD0  0x00000000bfc2ffd0 0x0000000000000004
+config_BFC2FFD4  0x00000000bfc2ffd4 0x0000000000000004
+config_BFC2FFD8  0x00000000bfc2ffd8 0x0000000000000004
+config_BFC2FFDC  0x00000000bfc2ffdc 0x0000000000000004
+config_BFC2FFE0  0x00000000bfc2ffe0 0x0000000000000004
+config_BFC2FFE4  0x00000000bfc2ffe4 0x0000000000000004
+config_BFC2FFE8  0x00000000bfc2ffe8 0x0000000000000004
+config_BFC2FFEC  0x00000000bfc2ffec 0x0000000000000004
+config_BFC2FFF0  0x00000000bfc2fff0 0x0000000000000004
+config_BFC2FFF4  0x00000000bfc2fff4 0x0000000000000004
+config_BFC2FFF8  0x00000000bfc2fff8 0x0000000000000004
+config_BFC2FFFC  0x00000000bfc2fffc 0x0000000000000004
+upperbootaliaslastpage 0x00000000bfc30000 0x0000000000004000
+boot1            0x00000000bfc40000 0x000000000000ff00
+config_BFC4FF40  0x00000000bfc4ff40 0x0000000000000004
+config_BFC4FF44  0x00000000bfc4ff44 0x0000000000000004
+config_BFC4FF48  0x00000000bfc4ff48 0x0000000000000004
+config_BFC4FF4C  0x00000000bfc4ff4c 0x0000000000000004
+config_BFC4FF50  0x00000000bfc4ff50 0x0000000000000004
+config_BFC4FF54  0x00000000bfc4ff54 0x0000000000000004
+config_BFC4FF58  0x00000000bfc4ff58 0x0000000000000004
+config_BFC4FF5C  0x00000000bfc4ff5c 0x0000000000000004
+config_BFC4FF60  0x00000000bfc4ff60 0x0000000000000004
+config_BFC4FF64  0x00000000bfc4ff64 0x0000000000000004
+config_BFC4FF68  0x00000000bfc4ff68 0x0000000000000004
+config_BFC4FF6C  0x00000000bfc4ff6c 0x0000000000000004
+config_BFC4FF70  0x00000000bfc4ff70 0x0000000000000004
+config_BFC4FF74  0x00000000bfc4ff74 0x0000000000000004
+config_BFC4FF78  0x00000000bfc4ff78 0x0000000000000004
+config_BFC4FF7C  0x00000000bfc4ff7c 0x0000000000000004
+config_BFC4FFC0  0x00000000bfc4ffc0 0x0000000000000004
+config_BFC4FFC4  0x00000000bfc4ffc4 0x0000000000000004
+config_BFC4FFC8  0x00000000bfc4ffc8 0x0000000000000004
+config_BFC4FFCC  0x00000000bfc4ffcc 0x0000000000000004
+config_BFC4FFD0  0x00000000bfc4ffd0 0x0000000000000004
+config_BFC4FFD4  0x00000000bfc4ffd4 0x0000000000000004
+config_BFC4FFD8  0x00000000bfc4ffd8 0x0000000000000004
+config_BFC4FFDC  0x00000000bfc4ffdc 0x0000000000000004
+config_BFC4FFE0  0x00000000bfc4ffe0 0x0000000000000004
+config_BFC4FFE4  0x00000000bfc4ffe4 0x0000000000000004
+config_BFC4FFE8  0x00000000bfc4ffe8 0x0000000000000004
+config_BFC4FFEC  0x00000000bfc4ffec 0x0000000000000004
+config_BFC4FFF0  0x00000000bfc4fff0 0x0000000000000004
+config_BFC4FFF4  0x00000000bfc4fff4 0x0000000000000004
+config_BFC4FFF8  0x00000000bfc4fff8 0x0000000000000004
+config_BFC4FFFC  0x00000000bfc4fffc 0x0000000000000004
+boot1lastpage    0x00000000bfc50000 0x0000000000004000
+config_BFC54000  0x00000000bfc54000 0x0000000000000004
+config_BFC54004  0x00000000bfc54004 0x0000000000000004
+config_BFC54008  0x00000000bfc54008 0x0000000000000004
+config_BFC5400C  0x00000000bfc5400c 0x0000000000000004
+config_BFC54010  0x00000000bfc54010 0x0000000000000004
+config_BFC5401C  0x00000000bfc5401c 0x0000000000000004
+config_BFC54020  0x00000000bfc54020 0x0000000000000004
+config_BFC54024  0x00000000bfc54024 0x0000000000000004
+boot2            0x00000000bfc60000 0x000000000000ff00
+config_BFC6FF40  0x00000000bfc6ff40 0x0000000000000004
+config_BFC6FF44  0x00000000bfc6ff44 0x0000000000000004
+config_BFC6FF48  0x00000000bfc6ff48 0x0000000000000004
+config_BFC6FF4C  0x00000000bfc6ff4c 0x0000000000000004
+config_BFC6FF50  0x00000000bfc6ff50 0x0000000000000004
+config_BFC6FF54  0x00000000bfc6ff54 0x0000000000000004
+config_BFC6FF58  0x00000000bfc6ff58 0x0000000000000004
+config_BFC6FF5C  0x00000000bfc6ff5c 0x0000000000000004
+config_BFC6FF60  0x00000000bfc6ff60 0x0000000000000004
+config_BFC6FF64  0x00000000bfc6ff64 0x0000000000000004
+config_BFC6FF68  0x00000000bfc6ff68 0x0000000000000004
+config_BFC6FF6C  0x00000000bfc6ff6c 0x0000000000000004
+config_BFC6FF70  0x00000000bfc6ff70 0x0000000000000004
+config_BFC6FF74  0x00000000bfc6ff74 0x0000000000000004
+config_BFC6FF78  0x00000000bfc6ff78 0x0000000000000004
+config_BFC6FF7C  0x00000000bfc6ff7c 0x0000000000000004
+config_BFC6FFC0  0x00000000bfc6ffc0 0x0000000000000004
+config_BFC6FFC4  0x00000000bfc6ffc4 0x0000000000000004
+config_BFC6FFC8  0x00000000bfc6ffc8 0x0000000000000004
+config_BFC6FFCC  0x00000000bfc6ffcc 0x0000000000000004
+config_BFC6FFD0  0x00000000bfc6ffd0 0x0000000000000004
+config_BFC6FFD4  0x00000000bfc6ffd4 0x0000000000000004
+config_BFC6FFD8  0x00000000bfc6ffd8 0x0000000000000004
+config_BFC6FFDC  0x00000000bfc6ffdc 0x0000000000000004
+config_BFC6FFE0  0x00000000bfc6ffe0 0x0000000000000004
+config_BFC6FFE4  0x00000000bfc6ffe4 0x0000000000000004
+config_BFC6FFE8  0x00000000bfc6ffe8 0x0000000000000004
+config_BFC6FFEC  0x00000000bfc6ffec 0x0000000000000004
+config_BFC6FFF0  0x00000000bfc6fff0 0x0000000000000004
+config_BFC6FFF4  0x00000000bfc6fff4 0x0000000000000004
+config_BFC6FFF8  0x00000000bfc6fff8 0x0000000000000004
+config_BFC6FFFC  0x00000000bfc6fffc 0x0000000000000004
+boot2lastpage    0x00000000bfc70000 0x0000000000004000
+kseg0_data_mem   0x0000000080000000 0x0000000000080000 w !x
+sfrs             0x00000000bf800000 0x0000000000100000
+configsfrs_BFC0FF40 0x00000000bfc0ff40 0x0000000000000040
+configsfrs_BFC0FFC0 0x00000000bfc0ffc0 0x0000000000000040
+configsfrs_BFC2FF40 0x00000000bfc2ff40 0x0000000000000040
+configsfrs_BFC2FFC0 0x00000000bfc2ffc0 0x0000000000000040
+configsfrs_BFC4FF40 0x00000000bfc4ff40 0x0000000000000040
+configsfrs_BFC4FFC0 0x00000000bfc4ffc0 0x0000000000000040
+configsfrs_BFC54000 0x00000000bfc54000 0x0000000000000020
+configsfrs_BFC6FF40 0x00000000bfc6ff40 0x0000000000000040
+configsfrs_BFC6FFC0 0x00000000bfc6ffc0 0x0000000000000040
+kseg2_ebi_data_mem 0x00000000c0000000 0x0000000004000000
+kseg2_sqi_data_mem 0x00000000d0000000 0x0000000004000000
+kseg3_ebi_data_mem 0x00000000e0000000 0x0000000004000000
+kseg3_sqi_data_mem 0x00000000f0000000 0x0000000004000000
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+LOAD build/default/production/newmain.o
+                0x0000000000000001                __MPLAB_BUILD = 0x1
+                0x0000000000001000                _min_heap_size = 0x1000
+LOAD C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+LOAD C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+LOAD C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a
+START GROUP
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\liblmalloc-musl.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libdebug.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-musl.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libm-musl.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libdspr2.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libdsp.a
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a
+END GROUP
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a
+                0x0000000000000400                PROVIDE (_min_stack_size = 0x400)
+START GROUP
+LOAD c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+END GROUP
+                0x0000000000000001                PROVIDE (_vector_spacing = 0x1)
+                0x000000009d000000                PROVIDE (_ebase_address = 0x9d000000)
+                0x00000000bfc00000                _RESET_ADDR = 0xbfc00000
+                0x00000000bfc00380                _BEV_EXCPT_ADDR = 0xbfc00380
+                0x00000000bfc00480                _DBG_EXCPT_ADDR = 0xbfc00480
+                0x000000009d000000                _SIMPLE_TLB_REFILL_EXCPT_ADDR = (_ebase_address + 0x0)
+                0x000000009d000100                _CACHE_ERR_EXCPT_ADDR = (_ebase_address + 0x100)
+                0x000000009d000180                _GEN_EXCPT_ADDR = (_ebase_address + 0x180)
+
+.config_BFC0FF40
+ *(.config_BFC0FF40)
+
+.config_BFC0FF44
+ *(.config_BFC0FF44)
+
+.config_BFC0FF48
+ *(.config_BFC0FF48)
+
+.config_BFC0FF4C
+ *(.config_BFC0FF4C)
+
+.config_BFC0FF50
+ *(.config_BFC0FF50)
+
+.config_BFC0FF54
+ *(.config_BFC0FF54)
+
+.config_BFC0FF58
+ *(.config_BFC0FF58)
+
+.config_BFC0FF5C
+ *(.config_BFC0FF5C)
+
+.config_BFC0FF60
+ *(.config_BFC0FF60)
+
+.config_BFC0FF64
+ *(.config_BFC0FF64)
+
+.config_BFC0FF68
+ *(.config_BFC0FF68)
+
+.config_BFC0FF6C
+ *(.config_BFC0FF6C)
+
+.config_BFC0FF70
+ *(.config_BFC0FF70)
+
+.config_BFC0FF74
+ *(.config_BFC0FF74)
+
+.config_BFC0FF78
+ *(.config_BFC0FF78)
+
+.config_BFC0FF7C
+ *(.config_BFC0FF7C)
+
+.config_BFC0FFC0
+                0x00000000bfc0ffc0        0x4
+ *(.config_BFC0FFC0)
+ .config_BFC0FFC0
+                0x00000000bfc0ffc0        0x4 build/default/production/newmain.o
+                0x00000000bfc0ffc0                __config_BFC0FFC0
+
+.config_BFC0FFC4
+                0x00000000bfc0ffc4        0x4
+ *(.config_BFC0FFC4)
+ .config_BFC0FFC4
+                0x00000000bfc0ffc4        0x4 build/default/production/newmain.o
+                0x00000000bfc0ffc4                __config_BFC0FFC4
+
+.config_BFC0FFC8
+                0x00000000bfc0ffc8        0x4
+ *(.config_BFC0FFC8)
+ .config_BFC0FFC8
+                0x00000000bfc0ffc8        0x4 build/default/production/newmain.o
+                0x00000000bfc0ffc8                __config_BFC0FFC8
+
+.config_BFC0FFCC
+                0x00000000bfc0ffcc        0x4
+ *(.config_BFC0FFCC)
+ .config_BFC0FFCC
+                0x00000000bfc0ffcc        0x4 build/default/production/newmain.o
+                0x00000000bfc0ffcc                __config_BFC0FFCC
+
+.config_BFC0FFD0
+ *(.config_BFC0FFD0)
+
+.config_BFC0FFD4
+ *(.config_BFC0FFD4)
+
+.config_BFC0FFD8
+ *(.config_BFC0FFD8)
+
+.config_BFC0FFDC
+                0x00000000bfc0ffdc        0x4
+ *(.config_BFC0FFDC)
+ .config_BFC0FFDC
+                0x00000000bfc0ffdc        0x4 build/default/production/newmain.o
+                0x00000000bfc0ffdc                __config_BFC0FFDC
+
+.config_BFC0FFE0
+ *(.config_BFC0FFE0)
+
+.config_BFC0FFE4
+ *(.config_BFC0FFE4)
+
+.config_BFC0FFE8
+ *(.config_BFC0FFE8)
+
+.config_BFC0FFEC
+ *(.config_BFC0FFEC)
+
+.config_BFC0FFF0
+ *(.config_BFC0FFF0)
+
+.config_BFC0FFF4
+ *(.config_BFC0FFF4)
+
+.config_BFC0FFF8
+ *(.config_BFC0FFF8)
+
+.config_BFC0FFFC
+ *(.config_BFC0FFFC)
+
+.config_BFC2FF40
+ *(.config_BFC2FF40)
+
+.config_BFC2FF44
+ *(.config_BFC2FF44)
+
+.config_BFC2FF48
+ *(.config_BFC2FF48)
+
+.config_BFC2FF4C
+ *(.config_BFC2FF4C)
+
+.config_BFC2FF50
+ *(.config_BFC2FF50)
+
+.config_BFC2FF54
+ *(.config_BFC2FF54)
+
+.config_BFC2FF58
+ *(.config_BFC2FF58)
+
+.config_BFC2FF5C
+ *(.config_BFC2FF5C)
+
+.config_BFC2FF60
+ *(.config_BFC2FF60)
+
+.config_BFC2FF64
+ *(.config_BFC2FF64)
+
+.config_BFC2FF68
+ *(.config_BFC2FF68)
+
+.config_BFC2FF6C
+ *(.config_BFC2FF6C)
+
+.config_BFC2FF70
+ *(.config_BFC2FF70)
+
+.config_BFC2FF74
+ *(.config_BFC2FF74)
+
+.config_BFC2FF78
+ *(.config_BFC2FF78)
+
+.config_BFC2FF7C
+ *(.config_BFC2FF7C)
+
+.config_BFC2FFC0
+ *(.config_BFC2FFC0)
+
+.config_BFC2FFC4
+ *(.config_BFC2FFC4)
+
+.config_BFC2FFC8
+ *(.config_BFC2FFC8)
+
+.config_BFC2FFCC
+ *(.config_BFC2FFCC)
+
+.config_BFC2FFD0
+ *(.config_BFC2FFD0)
+
+.config_BFC2FFD4
+ *(.config_BFC2FFD4)
+
+.config_BFC2FFD8
+ *(.config_BFC2FFD8)
+
+.config_BFC2FFDC
+ *(.config_BFC2FFDC)
+
+.config_BFC2FFE0
+ *(.config_BFC2FFE0)
+
+.config_BFC2FFE4
+ *(.config_BFC2FFE4)
+
+.config_BFC2FFE8
+ *(.config_BFC2FFE8)
+
+.config_BFC2FFEC
+ *(.config_BFC2FFEC)
+
+.config_BFC2FFF0
+ *(.config_BFC2FFF0)
+
+.config_BFC2FFF4
+ *(.config_BFC2FFF4)
+
+.config_BFC2FFF8
+ *(.config_BFC2FFF8)
+
+.config_BFC2FFFC
+ *(.config_BFC2FFFC)
+
+.config_BFC4FF40
+ *(.config_BFC4FF40)
+
+.config_BFC4FF44
+ *(.config_BFC4FF44)
+
+.config_BFC4FF48
+ *(.config_BFC4FF48)
+
+.config_BFC4FF4C
+ *(.config_BFC4FF4C)
+
+.config_BFC4FF50
+ *(.config_BFC4FF50)
+
+.config_BFC4FF54
+ *(.config_BFC4FF54)
+
+.config_BFC4FF58
+ *(.config_BFC4FF58)
+
+.config_BFC4FF5C
+ *(.config_BFC4FF5C)
+
+.config_BFC4FF60
+ *(.config_BFC4FF60)
+
+.config_BFC4FF64
+ *(.config_BFC4FF64)
+
+.config_BFC4FF68
+ *(.config_BFC4FF68)
+
+.config_BFC4FF6C
+ *(.config_BFC4FF6C)
+
+.config_BFC4FF70
+ *(.config_BFC4FF70)
+
+.config_BFC4FF74
+ *(.config_BFC4FF74)
+
+.config_BFC4FF78
+ *(.config_BFC4FF78)
+
+.config_BFC4FF7C
+ *(.config_BFC4FF7C)
+
+.config_BFC4FFC0
+ *(.config_BFC4FFC0)
+
+.config_BFC4FFC4
+ *(.config_BFC4FFC4)
+
+.config_BFC4FFC8
+ *(.config_BFC4FFC8)
+
+.config_BFC4FFCC
+ *(.config_BFC4FFCC)
+
+.config_BFC4FFD0
+ *(.config_BFC4FFD0)
+
+.config_BFC4FFD4
+ *(.config_BFC4FFD4)
+
+.config_BFC4FFD8
+ *(.config_BFC4FFD8)
+
+.config_BFC4FFDC
+ *(.config_BFC4FFDC)
+
+.config_BFC4FFE0
+ *(.config_BFC4FFE0)
+
+.config_BFC4FFE4
+ *(.config_BFC4FFE4)
+
+.config_BFC4FFE8
+ *(.config_BFC4FFE8)
+
+.config_BFC4FFEC
+ *(.config_BFC4FFEC)
+
+.config_BFC4FFF0
+ *(.config_BFC4FFF0)
+
+.config_BFC4FFF4
+ *(.config_BFC4FFF4)
+
+.config_BFC4FFF8
+ *(.config_BFC4FFF8)
+
+.config_BFC4FFFC
+ *(.config_BFC4FFFC)
+
+.config_BFC54000
+ *(.config_BFC54000)
+
+.config_BFC54004
+ *(.config_BFC54004)
+
+.config_BFC54008
+ *(.config_BFC54008)
+
+.config_BFC5400C
+ *(.config_BFC5400C)
+
+.config_BFC54010
+ *(.config_BFC54010)
+
+.config_BFC5401C
+ *(.config_BFC5401C)
+
+.config_BFC54020
+ *(.config_BFC54020)
+
+.config_BFC54024
+ *(.config_BFC54024)
+
+.config_BFC6FF40
+ *(.config_BFC6FF40)
+
+.config_BFC6FF44
+ *(.config_BFC6FF44)
+
+.config_BFC6FF48
+ *(.config_BFC6FF48)
+
+.config_BFC6FF4C
+ *(.config_BFC6FF4C)
+
+.config_BFC6FF50
+ *(.config_BFC6FF50)
+
+.config_BFC6FF54
+ *(.config_BFC6FF54)
+
+.config_BFC6FF58
+ *(.config_BFC6FF58)
+
+.config_BFC6FF5C
+ *(.config_BFC6FF5C)
+
+.config_BFC6FF60
+ *(.config_BFC6FF60)
+
+.config_BFC6FF64
+ *(.config_BFC6FF64)
+
+.config_BFC6FF68
+ *(.config_BFC6FF68)
+
+.config_BFC6FF6C
+ *(.config_BFC6FF6C)
+
+.config_BFC6FF70
+ *(.config_BFC6FF70)
+
+.config_BFC6FF74
+ *(.config_BFC6FF74)
+
+.config_BFC6FF78
+ *(.config_BFC6FF78)
+
+.config_BFC6FF7C
+ *(.config_BFC6FF7C)
+
+.config_BFC6FFC0
+ *(.config_BFC6FFC0)
+
+.config_BFC6FFC4
+ *(.config_BFC6FFC4)
+
+.config_BFC6FFC8
+ *(.config_BFC6FFC8)
+
+.config_BFC6FFCC
+ *(.config_BFC6FFCC)
+
+.config_BFC6FFD0
+ *(.config_BFC6FFD0)
+
+.config_BFC6FFD4
+ *(.config_BFC6FFD4)
+
+.config_BFC6FFD8
+ *(.config_BFC6FFD8)
+
+.config_BFC6FFDC
+ *(.config_BFC6FFDC)
+
+.config_BFC6FFE0
+ *(.config_BFC6FFE0)
+
+.config_BFC6FFE4
+ *(.config_BFC6FFE4)
+
+.config_BFC6FFE8
+ *(.config_BFC6FFE8)
+
+.config_BFC6FFEC
+ *(.config_BFC6FFEC)
+
+.config_BFC6FFF0
+ *(.config_BFC6FFF0)
+
+.config_BFC6FFF4
+ *(.config_BFC6FFF4)
+
+.config_BFC6FFF8
+ *(.config_BFC6FFF8)
+
+.config_BFC6FFFC
+ *(.config_BFC6FFFC)
+
+.reset          0x00000000bfc00000      0x198
+ *(.reset)
+ .reset         0x00000000bfc00000       0x18 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+                0x00000000bfc00000                _reset
+ *(.reset.startup)
+ .reset.startup
+                0x00000000bfc00018      0x180 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+                0x00000000bfc00018                _startup
+
+.bev_excpt      0x00000000bfc00380       0x10
+ *(.bev_handler)
+ .bev_handler   0x00000000bfc00380       0x10 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.cache_init     0x00000000bfc004b0      0x218
+ *(.cache_init)
+ *(.cache_init.*)
+ .cache_init.cache
+                0x00000000bfc004b0       0xc0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .cache_init.pic32_size_cache
+                0x00000000bfc00570       0x58 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+                0x00000000bfc00570                __pic32_size_cache
+ .cache_init.pic32_init_cache
+                0x00000000bfc005c8      0x100 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+                0x00000000bfc005c8                __pic32_init_cache
+
+.simple_tlb_refill_excpt
+                0x000000009d000000       0x10
+ *(.simple_tlb_refill_vector)
+ .simple_tlb_refill_vector
+                0x000000009d000000       0x10 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.cache_err_excpt
+                0x000000009d000100       0x10
+ *(.cache_err_vector)
+ .cache_err_vector
+                0x000000009d000100       0x10 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.app_excpt      0x000000009d000180       0x10
+ *(.gen_handler)
+ .gen_handler   0x000000009d000180       0x10 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.vectors        0x000000009d000200       0x50
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_0 = DEFINED (__vector_dispatch_0)?(. - _ebase_address):__vector_offset_default
+ *(.vector_0)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_1 = DEFINED (__vector_dispatch_1)?(. - _ebase_address):__vector_offset_default
+ *(.vector_1)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_2 = DEFINED (__vector_dispatch_2)?(. - _ebase_address):__vector_offset_default
+ *(.vector_2)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_3 = DEFINED (__vector_dispatch_3)?(. - _ebase_address):__vector_offset_default
+ *(.vector_3)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_4 = DEFINED (__vector_dispatch_4)?(. - _ebase_address):__vector_offset_default
+ *(.vector_4)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_5 = DEFINED (__vector_dispatch_5)?(. - _ebase_address):__vector_offset_default
+ *(.vector_5)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_6 = DEFINED (__vector_dispatch_6)?(. - _ebase_address):__vector_offset_default
+ *(.vector_6)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_7 = DEFINED (__vector_dispatch_7)?(. - _ebase_address):__vector_offset_default
+ *(.vector_7)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_8 = DEFINED (__vector_dispatch_8)?(. - _ebase_address):__vector_offset_default
+ *(.vector_8)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_9 = DEFINED (__vector_dispatch_9)?(. - _ebase_address):__vector_offset_default
+ *(.vector_9)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_10 = DEFINED (__vector_dispatch_10)?(. - _ebase_address):__vector_offset_default
+ *(.vector_10)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_11 = DEFINED (__vector_dispatch_11)?(. - _ebase_address):__vector_offset_default
+ *(.vector_11)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_12 = DEFINED (__vector_dispatch_12)?(. - _ebase_address):__vector_offset_default
+ *(.vector_12)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_13 = DEFINED (__vector_dispatch_13)?(. - _ebase_address):__vector_offset_default
+ *(.vector_13)
+                0x000000009d000200                . = ALIGN (0x4)
+                0x0000000000000200                __vector_offset_14 = DEFINED (__vector_dispatch_14)?(. - _ebase_address):__vector_offset_default
+ *(.vector_14)
+ .vector_14     0x000000009d000200        0x8 build/default/production/newmain.o
+                0x000000009d000200                __vector_dispatch_14
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_15 = DEFINED (__vector_dispatch_15)?(. - _ebase_address):__vector_offset_default
+ *(.vector_15)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_16 = DEFINED (__vector_dispatch_16)?(. - _ebase_address):__vector_offset_default
+ *(.vector_16)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_17 = DEFINED (__vector_dispatch_17)?(. - _ebase_address):__vector_offset_default
+ *(.vector_17)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_18 = DEFINED (__vector_dispatch_18)?(. - _ebase_address):__vector_offset_default
+ *(.vector_18)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_19 = DEFINED (__vector_dispatch_19)?(. - _ebase_address):__vector_offset_default
+ *(.vector_19)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_20 = DEFINED (__vector_dispatch_20)?(. - _ebase_address):__vector_offset_default
+ *(.vector_20)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_21 = DEFINED (__vector_dispatch_21)?(. - _ebase_address):__vector_offset_default
+ *(.vector_21)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_22 = DEFINED (__vector_dispatch_22)?(. - _ebase_address):__vector_offset_default
+ *(.vector_22)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_23 = DEFINED (__vector_dispatch_23)?(. - _ebase_address):__vector_offset_default
+ *(.vector_23)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_24 = DEFINED (__vector_dispatch_24)?(. - _ebase_address):__vector_offset_default
+ *(.vector_24)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_25 = DEFINED (__vector_dispatch_25)?(. - _ebase_address):__vector_offset_default
+ *(.vector_25)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_26 = DEFINED (__vector_dispatch_26)?(. - _ebase_address):__vector_offset_default
+ *(.vector_26)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_27 = DEFINED (__vector_dispatch_27)?(. - _ebase_address):__vector_offset_default
+ *(.vector_27)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_28 = DEFINED (__vector_dispatch_28)?(. - _ebase_address):__vector_offset_default
+ *(.vector_28)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_29 = DEFINED (__vector_dispatch_29)?(. - _ebase_address):__vector_offset_default
+ *(.vector_29)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_30 = DEFINED (__vector_dispatch_30)?(. - _ebase_address):__vector_offset_default
+ *(.vector_30)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_31 = DEFINED (__vector_dispatch_31)?(. - _ebase_address):__vector_offset_default
+ *(.vector_31)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_32 = DEFINED (__vector_dispatch_32)?(. - _ebase_address):__vector_offset_default
+ *(.vector_32)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_33 = DEFINED (__vector_dispatch_33)?(. - _ebase_address):__vector_offset_default
+ *(.vector_33)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_34 = DEFINED (__vector_dispatch_34)?(. - _ebase_address):__vector_offset_default
+ *(.vector_34)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_35 = DEFINED (__vector_dispatch_35)?(. - _ebase_address):__vector_offset_default
+ *(.vector_35)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_36 = DEFINED (__vector_dispatch_36)?(. - _ebase_address):__vector_offset_default
+ *(.vector_36)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_37 = DEFINED (__vector_dispatch_37)?(. - _ebase_address):__vector_offset_default
+ *(.vector_37)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_38 = DEFINED (__vector_dispatch_38)?(. - _ebase_address):__vector_offset_default
+ *(.vector_38)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_39 = DEFINED (__vector_dispatch_39)?(. - _ebase_address):__vector_offset_default
+ *(.vector_39)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_40 = DEFINED (__vector_dispatch_40)?(. - _ebase_address):__vector_offset_default
+ *(.vector_40)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_41 = DEFINED (__vector_dispatch_41)?(. - _ebase_address):__vector_offset_default
+ *(.vector_41)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_42 = DEFINED (__vector_dispatch_42)?(. - _ebase_address):__vector_offset_default
+ *(.vector_42)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_43 = DEFINED (__vector_dispatch_43)?(. - _ebase_address):__vector_offset_default
+ *(.vector_43)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_44 = DEFINED (__vector_dispatch_44)?(. - _ebase_address):__vector_offset_default
+ *(.vector_44)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_45 = DEFINED (__vector_dispatch_45)?(. - _ebase_address):__vector_offset_default
+ *(.vector_45)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_46 = DEFINED (__vector_dispatch_46)?(. - _ebase_address):__vector_offset_default
+ *(.vector_46)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_47 = DEFINED (__vector_dispatch_47)?(. - _ebase_address):__vector_offset_default
+ *(.vector_47)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_48 = DEFINED (__vector_dispatch_48)?(. - _ebase_address):__vector_offset_default
+ *(.vector_48)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_49 = DEFINED (__vector_dispatch_49)?(. - _ebase_address):__vector_offset_default
+ *(.vector_49)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_50 = DEFINED (__vector_dispatch_50)?(. - _ebase_address):__vector_offset_default
+ *(.vector_50)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_51 = DEFINED (__vector_dispatch_51)?(. - _ebase_address):__vector_offset_default
+ *(.vector_51)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_52 = DEFINED (__vector_dispatch_52)?(. - _ebase_address):__vector_offset_default
+ *(.vector_52)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_53 = DEFINED (__vector_dispatch_53)?(. - _ebase_address):__vector_offset_default
+ *(.vector_53)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_54 = DEFINED (__vector_dispatch_54)?(. - _ebase_address):__vector_offset_default
+ *(.vector_54)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_55 = DEFINED (__vector_dispatch_55)?(. - _ebase_address):__vector_offset_default
+ *(.vector_55)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_56 = DEFINED (__vector_dispatch_56)?(. - _ebase_address):__vector_offset_default
+ *(.vector_56)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_57 = DEFINED (__vector_dispatch_57)?(. - _ebase_address):__vector_offset_default
+ *(.vector_57)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_58 = DEFINED (__vector_dispatch_58)?(. - _ebase_address):__vector_offset_default
+ *(.vector_58)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_59 = DEFINED (__vector_dispatch_59)?(. - _ebase_address):__vector_offset_default
+ *(.vector_59)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_60 = DEFINED (__vector_dispatch_60)?(. - _ebase_address):__vector_offset_default
+ *(.vector_60)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_61 = DEFINED (__vector_dispatch_61)?(. - _ebase_address):__vector_offset_default
+ *(.vector_61)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_62 = DEFINED (__vector_dispatch_62)?(. - _ebase_address):__vector_offset_default
+ *(.vector_62)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_63 = DEFINED (__vector_dispatch_63)?(. - _ebase_address):__vector_offset_default
+ *(.vector_63)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_64 = DEFINED (__vector_dispatch_64)?(. - _ebase_address):__vector_offset_default
+ *(.vector_64)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_65 = DEFINED (__vector_dispatch_65)?(. - _ebase_address):__vector_offset_default
+ *(.vector_65)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_66 = DEFINED (__vector_dispatch_66)?(. - _ebase_address):__vector_offset_default
+ *(.vector_66)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_67 = DEFINED (__vector_dispatch_67)?(. - _ebase_address):__vector_offset_default
+ *(.vector_67)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_68 = DEFINED (__vector_dispatch_68)?(. - _ebase_address):__vector_offset_default
+ *(.vector_68)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_69 = DEFINED (__vector_dispatch_69)?(. - _ebase_address):__vector_offset_default
+ *(.vector_69)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_70 = DEFINED (__vector_dispatch_70)?(. - _ebase_address):__vector_offset_default
+ *(.vector_70)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_71 = DEFINED (__vector_dispatch_71)?(. - _ebase_address):__vector_offset_default
+ *(.vector_71)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_72 = DEFINED (__vector_dispatch_72)?(. - _ebase_address):__vector_offset_default
+ *(.vector_72)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_73 = DEFINED (__vector_dispatch_73)?(. - _ebase_address):__vector_offset_default
+ *(.vector_73)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_74 = DEFINED (__vector_dispatch_74)?(. - _ebase_address):__vector_offset_default
+ *(.vector_74)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_75 = DEFINED (__vector_dispatch_75)?(. - _ebase_address):__vector_offset_default
+ *(.vector_75)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_76 = DEFINED (__vector_dispatch_76)?(. - _ebase_address):__vector_offset_default
+ *(.vector_76)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_77 = DEFINED (__vector_dispatch_77)?(. - _ebase_address):__vector_offset_default
+ *(.vector_77)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_78 = DEFINED (__vector_dispatch_78)?(. - _ebase_address):__vector_offset_default
+ *(.vector_78)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_79 = DEFINED (__vector_dispatch_79)?(. - _ebase_address):__vector_offset_default
+ *(.vector_79)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_80 = DEFINED (__vector_dispatch_80)?(. - _ebase_address):__vector_offset_default
+ *(.vector_80)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_81 = DEFINED (__vector_dispatch_81)?(. - _ebase_address):__vector_offset_default
+ *(.vector_81)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_82 = DEFINED (__vector_dispatch_82)?(. - _ebase_address):__vector_offset_default
+ *(.vector_82)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_83 = DEFINED (__vector_dispatch_83)?(. - _ebase_address):__vector_offset_default
+ *(.vector_83)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_84 = DEFINED (__vector_dispatch_84)?(. - _ebase_address):__vector_offset_default
+ *(.vector_84)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_85 = DEFINED (__vector_dispatch_85)?(. - _ebase_address):__vector_offset_default
+ *(.vector_85)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_86 = DEFINED (__vector_dispatch_86)?(. - _ebase_address):__vector_offset_default
+ *(.vector_86)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_87 = DEFINED (__vector_dispatch_87)?(. - _ebase_address):__vector_offset_default
+ *(.vector_87)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_88 = DEFINED (__vector_dispatch_88)?(. - _ebase_address):__vector_offset_default
+ *(.vector_88)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_89 = DEFINED (__vector_dispatch_89)?(. - _ebase_address):__vector_offset_default
+ *(.vector_89)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_90 = DEFINED (__vector_dispatch_90)?(. - _ebase_address):__vector_offset_default
+ *(.vector_90)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_91 = DEFINED (__vector_dispatch_91)?(. - _ebase_address):__vector_offset_default
+ *(.vector_91)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_92 = DEFINED (__vector_dispatch_92)?(. - _ebase_address):__vector_offset_default
+ *(.vector_92)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_93 = DEFINED (__vector_dispatch_93)?(. - _ebase_address):__vector_offset_default
+ *(.vector_93)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_94 = DEFINED (__vector_dispatch_94)?(. - _ebase_address):__vector_offset_default
+ *(.vector_94)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_95 = DEFINED (__vector_dispatch_95)?(. - _ebase_address):__vector_offset_default
+ *(.vector_95)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_96 = DEFINED (__vector_dispatch_96)?(. - _ebase_address):__vector_offset_default
+ *(.vector_96)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_97 = DEFINED (__vector_dispatch_97)?(. - _ebase_address):__vector_offset_default
+ *(.vector_97)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_98 = DEFINED (__vector_dispatch_98)?(. - _ebase_address):__vector_offset_default
+ *(.vector_98)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_99 = DEFINED (__vector_dispatch_99)?(. - _ebase_address):__vector_offset_default
+ *(.vector_99)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_100 = DEFINED (__vector_dispatch_100)?(. - _ebase_address):__vector_offset_default
+ *(.vector_100)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_101 = DEFINED (__vector_dispatch_101)?(. - _ebase_address):__vector_offset_default
+ *(.vector_101)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_102 = DEFINED (__vector_dispatch_102)?(. - _ebase_address):__vector_offset_default
+ *(.vector_102)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_103 = DEFINED (__vector_dispatch_103)?(. - _ebase_address):__vector_offset_default
+ *(.vector_103)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_104 = DEFINED (__vector_dispatch_104)?(. - _ebase_address):__vector_offset_default
+ *(.vector_104)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_105 = DEFINED (__vector_dispatch_105)?(. - _ebase_address):__vector_offset_default
+ *(.vector_105)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_106 = DEFINED (__vector_dispatch_106)?(. - _ebase_address):__vector_offset_default
+ *(.vector_106)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_107 = DEFINED (__vector_dispatch_107)?(. - _ebase_address):__vector_offset_default
+ *(.vector_107)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_108 = DEFINED (__vector_dispatch_108)?(. - _ebase_address):__vector_offset_default
+ *(.vector_108)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_109 = DEFINED (__vector_dispatch_109)?(. - _ebase_address):__vector_offset_default
+ *(.vector_109)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_110 = DEFINED (__vector_dispatch_110)?(. - _ebase_address):__vector_offset_default
+ *(.vector_110)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_111 = DEFINED (__vector_dispatch_111)?(. - _ebase_address):__vector_offset_default
+ *(.vector_111)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_112 = DEFINED (__vector_dispatch_112)?(. - _ebase_address):__vector_offset_default
+ *(.vector_112)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_113 = DEFINED (__vector_dispatch_113)?(. - _ebase_address):__vector_offset_default
+ *(.vector_113)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_114 = DEFINED (__vector_dispatch_114)?(. - _ebase_address):__vector_offset_default
+ *(.vector_114)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_115 = DEFINED (__vector_dispatch_115)?(. - _ebase_address):__vector_offset_default
+ *(.vector_115)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_116 = DEFINED (__vector_dispatch_116)?(. - _ebase_address):__vector_offset_default
+ *(.vector_116)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_117 = DEFINED (__vector_dispatch_117)?(. - _ebase_address):__vector_offset_default
+ *(.vector_117)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_118 = DEFINED (__vector_dispatch_118)?(. - _ebase_address):__vector_offset_default
+ *(.vector_118)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_119 = DEFINED (__vector_dispatch_119)?(. - _ebase_address):__vector_offset_default
+ *(.vector_119)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_120 = DEFINED (__vector_dispatch_120)?(. - _ebase_address):__vector_offset_default
+ *(.vector_120)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_121 = DEFINED (__vector_dispatch_121)?(. - _ebase_address):__vector_offset_default
+ *(.vector_121)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_122 = DEFINED (__vector_dispatch_122)?(. - _ebase_address):__vector_offset_default
+ *(.vector_122)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_123 = DEFINED (__vector_dispatch_123)?(. - _ebase_address):__vector_offset_default
+ *(.vector_123)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_124 = DEFINED (__vector_dispatch_124)?(. - _ebase_address):__vector_offset_default
+ *(.vector_124)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_125 = DEFINED (__vector_dispatch_125)?(. - _ebase_address):__vector_offset_default
+ *(.vector_125)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_126 = DEFINED (__vector_dispatch_126)?(. - _ebase_address):__vector_offset_default
+ *(.vector_126)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_127 = DEFINED (__vector_dispatch_127)?(. - _ebase_address):__vector_offset_default
+ *(.vector_127)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_128 = DEFINED (__vector_dispatch_128)?(. - _ebase_address):__vector_offset_default
+ *(.vector_128)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_129 = DEFINED (__vector_dispatch_129)?(. - _ebase_address):__vector_offset_default
+ *(.vector_129)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_130 = DEFINED (__vector_dispatch_130)?(. - _ebase_address):__vector_offset_default
+ *(.vector_130)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_131 = DEFINED (__vector_dispatch_131)?(. - _ebase_address):__vector_offset_default
+ *(.vector_131)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_132 = DEFINED (__vector_dispatch_132)?(. - _ebase_address):__vector_offset_default
+ *(.vector_132)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_133 = DEFINED (__vector_dispatch_133)?(. - _ebase_address):__vector_offset_default
+ *(.vector_133)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_134 = DEFINED (__vector_dispatch_134)?(. - _ebase_address):__vector_offset_default
+ *(.vector_134)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_135 = DEFINED (__vector_dispatch_135)?(. - _ebase_address):__vector_offset_default
+ *(.vector_135)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_136 = DEFINED (__vector_dispatch_136)?(. - _ebase_address):__vector_offset_default
+ *(.vector_136)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_137 = DEFINED (__vector_dispatch_137)?(. - _ebase_address):__vector_offset_default
+ *(.vector_137)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_138 = DEFINED (__vector_dispatch_138)?(. - _ebase_address):__vector_offset_default
+ *(.vector_138)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_139 = DEFINED (__vector_dispatch_139)?(. - _ebase_address):__vector_offset_default
+ *(.vector_139)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_140 = DEFINED (__vector_dispatch_140)?(. - _ebase_address):__vector_offset_default
+ *(.vector_140)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_141 = DEFINED (__vector_dispatch_141)?(. - _ebase_address):__vector_offset_default
+ *(.vector_141)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_142 = DEFINED (__vector_dispatch_142)?(. - _ebase_address):__vector_offset_default
+ *(.vector_142)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_143 = DEFINED (__vector_dispatch_143)?(. - _ebase_address):__vector_offset_default
+ *(.vector_143)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_144 = DEFINED (__vector_dispatch_144)?(. - _ebase_address):__vector_offset_default
+ *(.vector_144)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_145 = DEFINED (__vector_dispatch_145)?(. - _ebase_address):__vector_offset_default
+ *(.vector_145)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_146 = DEFINED (__vector_dispatch_146)?(. - _ebase_address):__vector_offset_default
+ *(.vector_146)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_147 = DEFINED (__vector_dispatch_147)?(. - _ebase_address):__vector_offset_default
+ *(.vector_147)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_148 = DEFINED (__vector_dispatch_148)?(. - _ebase_address):__vector_offset_default
+ *(.vector_148)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_149 = DEFINED (__vector_dispatch_149)?(. - _ebase_address):__vector_offset_default
+ *(.vector_149)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_150 = DEFINED (__vector_dispatch_150)?(. - _ebase_address):__vector_offset_default
+ *(.vector_150)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_151 = DEFINED (__vector_dispatch_151)?(. - _ebase_address):__vector_offset_default
+ *(.vector_151)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_152 = DEFINED (__vector_dispatch_152)?(. - _ebase_address):__vector_offset_default
+ *(.vector_152)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_153 = DEFINED (__vector_dispatch_153)?(. - _ebase_address):__vector_offset_default
+ *(.vector_153)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_154 = DEFINED (__vector_dispatch_154)?(. - _ebase_address):__vector_offset_default
+ *(.vector_154)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_155 = DEFINED (__vector_dispatch_155)?(. - _ebase_address):__vector_offset_default
+ *(.vector_155)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_156 = DEFINED (__vector_dispatch_156)?(. - _ebase_address):__vector_offset_default
+ *(.vector_156)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_157 = DEFINED (__vector_dispatch_157)?(. - _ebase_address):__vector_offset_default
+ *(.vector_157)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_158 = DEFINED (__vector_dispatch_158)?(. - _ebase_address):__vector_offset_default
+ *(.vector_158)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_159 = DEFINED (__vector_dispatch_159)?(. - _ebase_address):__vector_offset_default
+ *(.vector_159)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_160 = DEFINED (__vector_dispatch_160)?(. - _ebase_address):__vector_offset_default
+ *(.vector_160)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_161 = DEFINED (__vector_dispatch_161)?(. - _ebase_address):__vector_offset_default
+ *(.vector_161)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_162 = DEFINED (__vector_dispatch_162)?(. - _ebase_address):__vector_offset_default
+ *(.vector_162)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_163 = DEFINED (__vector_dispatch_163)?(. - _ebase_address):__vector_offset_default
+ *(.vector_163)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_164 = DEFINED (__vector_dispatch_164)?(. - _ebase_address):__vector_offset_default
+ *(.vector_164)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_165 = DEFINED (__vector_dispatch_165)?(. - _ebase_address):__vector_offset_default
+ *(.vector_165)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_166 = DEFINED (__vector_dispatch_166)?(. - _ebase_address):__vector_offset_default
+ *(.vector_166)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_167 = DEFINED (__vector_dispatch_167)?(. - _ebase_address):__vector_offset_default
+ *(.vector_167)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_168 = DEFINED (__vector_dispatch_168)?(. - _ebase_address):__vector_offset_default
+ *(.vector_168)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_169 = DEFINED (__vector_dispatch_169)?(. - _ebase_address):__vector_offset_default
+ *(.vector_169)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_170 = DEFINED (__vector_dispatch_170)?(. - _ebase_address):__vector_offset_default
+ *(.vector_170)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_171 = DEFINED (__vector_dispatch_171)?(. - _ebase_address):__vector_offset_default
+ *(.vector_171)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_172 = DEFINED (__vector_dispatch_172)?(. - _ebase_address):__vector_offset_default
+ *(.vector_172)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_173 = DEFINED (__vector_dispatch_173)?(. - _ebase_address):__vector_offset_default
+ *(.vector_173)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_174 = DEFINED (__vector_dispatch_174)?(. - _ebase_address):__vector_offset_default
+ *(.vector_174)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_175 = DEFINED (__vector_dispatch_175)?(. - _ebase_address):__vector_offset_default
+ *(.vector_175)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_176 = DEFINED (__vector_dispatch_176)?(. - _ebase_address):__vector_offset_default
+ *(.vector_176)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_177 = DEFINED (__vector_dispatch_177)?(. - _ebase_address):__vector_offset_default
+ *(.vector_177)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_178 = DEFINED (__vector_dispatch_178)?(. - _ebase_address):__vector_offset_default
+ *(.vector_178)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_179 = DEFINED (__vector_dispatch_179)?(. - _ebase_address):__vector_offset_default
+ *(.vector_179)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_180 = DEFINED (__vector_dispatch_180)?(. - _ebase_address):__vector_offset_default
+ *(.vector_180)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_181 = DEFINED (__vector_dispatch_181)?(. - _ebase_address):__vector_offset_default
+ *(.vector_181)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_182 = DEFINED (__vector_dispatch_182)?(. - _ebase_address):__vector_offset_default
+ *(.vector_182)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_183 = DEFINED (__vector_dispatch_183)?(. - _ebase_address):__vector_offset_default
+ *(.vector_183)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_184 = DEFINED (__vector_dispatch_184)?(. - _ebase_address):__vector_offset_default
+ *(.vector_184)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_185 = DEFINED (__vector_dispatch_185)?(. - _ebase_address):__vector_offset_default
+ *(.vector_185)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_186 = DEFINED (__vector_dispatch_186)?(. - _ebase_address):__vector_offset_default
+ *(.vector_186)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_187 = DEFINED (__vector_dispatch_187)?(. - _ebase_address):__vector_offset_default
+ *(.vector_187)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_188 = DEFINED (__vector_dispatch_188)?(. - _ebase_address):__vector_offset_default
+ *(.vector_188)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_189 = DEFINED (__vector_dispatch_189)?(. - _ebase_address):__vector_offset_default
+ *(.vector_189)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_190 = DEFINED (__vector_dispatch_190)?(. - _ebase_address):__vector_offset_default
+ *(.vector_190)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_191 = DEFINED (__vector_dispatch_191)?(. - _ebase_address):__vector_offset_default
+ *(.vector_191)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_192 = DEFINED (__vector_dispatch_192)?(. - _ebase_address):__vector_offset_default
+ *(.vector_192)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_193 = DEFINED (__vector_dispatch_193)?(. - _ebase_address):__vector_offset_default
+ *(.vector_193)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_194 = DEFINED (__vector_dispatch_194)?(. - _ebase_address):__vector_offset_default
+ *(.vector_194)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_195 = DEFINED (__vector_dispatch_195)?(. - _ebase_address):__vector_offset_default
+ *(.vector_195)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_196 = DEFINED (__vector_dispatch_196)?(. - _ebase_address):__vector_offset_default
+ *(.vector_196)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_197 = DEFINED (__vector_dispatch_197)?(. - _ebase_address):__vector_offset_default
+ *(.vector_197)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_198 = DEFINED (__vector_dispatch_198)?(. - _ebase_address):__vector_offset_default
+ *(.vector_198)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_199 = DEFINED (__vector_dispatch_199)?(. - _ebase_address):__vector_offset_default
+ *(.vector_199)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_200 = DEFINED (__vector_dispatch_200)?(. - _ebase_address):__vector_offset_default
+ *(.vector_200)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_201 = DEFINED (__vector_dispatch_201)?(. - _ebase_address):__vector_offset_default
+ *(.vector_201)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_202 = DEFINED (__vector_dispatch_202)?(. - _ebase_address):__vector_offset_default
+ *(.vector_202)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_203 = DEFINED (__vector_dispatch_203)?(. - _ebase_address):__vector_offset_default
+ *(.vector_203)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_204 = DEFINED (__vector_dispatch_204)?(. - _ebase_address):__vector_offset_default
+ *(.vector_204)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_205 = DEFINED (__vector_dispatch_205)?(. - _ebase_address):__vector_offset_default
+ *(.vector_205)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_206 = DEFINED (__vector_dispatch_206)?(. - _ebase_address):__vector_offset_default
+ *(.vector_206)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_207 = DEFINED (__vector_dispatch_207)?(. - _ebase_address):__vector_offset_default
+ *(.vector_207)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_208 = DEFINED (__vector_dispatch_208)?(. - _ebase_address):__vector_offset_default
+ *(.vector_208)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_209 = DEFINED (__vector_dispatch_209)?(. - _ebase_address):__vector_offset_default
+ *(.vector_209)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_210 = DEFINED (__vector_dispatch_210)?(. - _ebase_address):__vector_offset_default
+ *(.vector_210)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_211 = DEFINED (__vector_dispatch_211)?(. - _ebase_address):__vector_offset_default
+ *(.vector_211)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_212 = DEFINED (__vector_dispatch_212)?(. - _ebase_address):__vector_offset_default
+ *(.vector_212)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_213 = DEFINED (__vector_dispatch_213)?(. - _ebase_address):__vector_offset_default
+ *(.vector_213)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_214 = DEFINED (__vector_dispatch_214)?(. - _ebase_address):__vector_offset_default
+ *(.vector_214)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_215 = DEFINED (__vector_dispatch_215)?(. - _ebase_address):__vector_offset_default
+ *(.vector_215)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_216 = DEFINED (__vector_dispatch_216)?(. - _ebase_address):__vector_offset_default
+ *(.vector_216)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_217 = DEFINED (__vector_dispatch_217)?(. - _ebase_address):__vector_offset_default
+ *(.vector_217)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_218 = DEFINED (__vector_dispatch_218)?(. - _ebase_address):__vector_offset_default
+ *(.vector_218)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_219 = DEFINED (__vector_dispatch_219)?(. - _ebase_address):__vector_offset_default
+ *(.vector_219)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_220 = DEFINED (__vector_dispatch_220)?(. - _ebase_address):__vector_offset_default
+ *(.vector_220)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_221 = DEFINED (__vector_dispatch_221)?(. - _ebase_address):__vector_offset_default
+ *(.vector_221)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_222 = DEFINED (__vector_dispatch_222)?(. - _ebase_address):__vector_offset_default
+ *(.vector_222)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_223 = DEFINED (__vector_dispatch_223)?(. - _ebase_address):__vector_offset_default
+ *(.vector_223)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_224 = DEFINED (__vector_dispatch_224)?(. - _ebase_address):__vector_offset_default
+ *(.vector_224)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_225 = DEFINED (__vector_dispatch_225)?(. - _ebase_address):__vector_offset_default
+ *(.vector_225)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_226 = DEFINED (__vector_dispatch_226)?(. - _ebase_address):__vector_offset_default
+ *(.vector_226)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_227 = DEFINED (__vector_dispatch_227)?(. - _ebase_address):__vector_offset_default
+ *(.vector_227)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_228 = DEFINED (__vector_dispatch_228)?(. - _ebase_address):__vector_offset_default
+ *(.vector_228)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_229 = DEFINED (__vector_dispatch_229)?(. - _ebase_address):__vector_offset_default
+ *(.vector_229)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_230 = DEFINED (__vector_dispatch_230)?(. - _ebase_address):__vector_offset_default
+ *(.vector_230)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_231 = DEFINED (__vector_dispatch_231)?(. - _ebase_address):__vector_offset_default
+ *(.vector_231)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_232 = DEFINED (__vector_dispatch_232)?(. - _ebase_address):__vector_offset_default
+ *(.vector_232)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_233 = DEFINED (__vector_dispatch_233)?(. - _ebase_address):__vector_offset_default
+ *(.vector_233)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_234 = DEFINED (__vector_dispatch_234)?(. - _ebase_address):__vector_offset_default
+ *(.vector_234)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_235 = DEFINED (__vector_dispatch_235)?(. - _ebase_address):__vector_offset_default
+ *(.vector_235)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_236 = DEFINED (__vector_dispatch_236)?(. - _ebase_address):__vector_offset_default
+ *(.vector_236)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_237 = DEFINED (__vector_dispatch_237)?(. - _ebase_address):__vector_offset_default
+ *(.vector_237)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_238 = DEFINED (__vector_dispatch_238)?(. - _ebase_address):__vector_offset_default
+ *(.vector_238)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_239 = DEFINED (__vector_dispatch_239)?(. - _ebase_address):__vector_offset_default
+ *(.vector_239)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_240 = DEFINED (__vector_dispatch_240)?(. - _ebase_address):__vector_offset_default
+ *(.vector_240)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_241 = DEFINED (__vector_dispatch_241)?(. - _ebase_address):__vector_offset_default
+ *(.vector_241)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_242 = DEFINED (__vector_dispatch_242)?(. - _ebase_address):__vector_offset_default
+ *(.vector_242)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_243 = DEFINED (__vector_dispatch_243)?(. - _ebase_address):__vector_offset_default
+ *(.vector_243)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_244 = DEFINED (__vector_dispatch_244)?(. - _ebase_address):__vector_offset_default
+ *(.vector_244)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_245 = DEFINED (__vector_dispatch_245)?(. - _ebase_address):__vector_offset_default
+ *(.vector_245)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_246 = DEFINED (__vector_dispatch_246)?(. - _ebase_address):__vector_offset_default
+ *(.vector_246)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_247 = DEFINED (__vector_dispatch_247)?(. - _ebase_address):__vector_offset_default
+ *(.vector_247)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_248 = DEFINED (__vector_dispatch_248)?(. - _ebase_address):__vector_offset_default
+ *(.vector_248)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_249 = DEFINED (__vector_dispatch_249)?(. - _ebase_address):__vector_offset_default
+ *(.vector_249)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_250 = DEFINED (__vector_dispatch_250)?(. - _ebase_address):__vector_offset_default
+ *(.vector_250)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_251 = DEFINED (__vector_dispatch_251)?(. - _ebase_address):__vector_offset_default
+ *(.vector_251)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_252 = DEFINED (__vector_dispatch_252)?(. - _ebase_address):__vector_offset_default
+ *(.vector_252)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_253 = DEFINED (__vector_dispatch_253)?(. - _ebase_address):__vector_offset_default
+ *(.vector_253)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_254 = DEFINED (__vector_dispatch_254)?(. - _ebase_address):__vector_offset_default
+ *(.vector_254)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_255 = DEFINED (__vector_dispatch_255)?(. - _ebase_address):__vector_offset_default
+ *(.vector_255)
+                0x000000009d000208                . = ALIGN (0x4)
+                0x0000000000000208                __vector_offset_default = (. - _ebase_address)
+ *(.vector_default)
+ .vector_default
+                0x000000009d000208       0x48 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+                0x000000009d000208                _DefaultInterrupt
+
+.startup
+ *(.startup)
+
+.text           0x000000009d000250        0x0
+ *(.stub .gnu.linkonce.t.*)
+ *(.text.*personality*)
+ *(.mips16.fn.*)
+ *(.mips16.call.*)
+ *(.gnu.warning)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.init           0x000000009d000250        0x0
+ *crti.o(.init)
+ *crtbegin.o(.init)
+ *(EXCLUDE_FILE(*crtn.o *crtend?.o *crtend.o) .init)
+ *crtend.o(.init)
+ *crtn.o(.init)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.fini           0x000000009d000250        0x0
+ *(.fini)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.preinit_array  0x000000009d000250        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.init_array     0x000000009d000250        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end = .)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.fini_array     0x000000009d000250        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.ctors          0x000000009d000250        0x0
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.dtors          0x000000009d000250        0x0
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.rodata         0x000000009d000250        0x0
+ *(.gnu.linkonce.r.*)
+ *(.rodata1)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.sdata2         0x000000009d000250        0x0
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.sbss2          0x000000009d000250        0x0
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.eh_frame
+ *(.eh_frame)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+                0x000000009d000250                . = ALIGN (0x4)
+
+.dbg_data       0x0000000080000000        0x0
+                0x0000000080000000                . = (. + DEFINED (_DEBUGGER)?0x200:0x0)
+                0x0000000080000000                . = (. + DEFINED (_DEBUGGER)?0x80:0x0)
+                0x0000000080000000                . = (. + DEFINED (_DEBUGGER)?0x100:0x0)
+
+.jcr            0x0000000080000000        0x0
+ *(.jcr)
+                0x0000000080000000                . = ALIGN (0x4)
+
+.eh_frame
+ *(.eh_frame)
+                0x0000000080000000                . = ALIGN (0x4)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+                0x0000000080000000                . = ALIGN (0x4)
+
+.persist        0x0000000080000000        0x0
+                0x0000000080000000                _persist_begin = .
+ *(.persist .persist.*)
+                0x0000000080000000                . = ALIGN (0x4)
+                0x0000000080000000                _persist_end = .
+
+.data           0x0000000080000000        0x0
+ *(.gnu.linkonce.d.*)
+ *(.data1)
+                0x0000000080000000                . = ALIGN (0x4)
+                0x0000000080000000                . = .
+                0x0000000080007ff0                _gp = (ALIGN (0x10) + 0x7ff0)
+
+.got            0x0000000080000000        0x0
+ *(.got.plt)
+ *(.got)
+                0x0000000080000000                . = ALIGN (0x4)
+
+.sdata          0x0000000080000000       0xc4
+                0x0000000080000000                _sdata_begin = .
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x0000000080000000       0xa0 build/default/production/newmain.o
+ .sdata         0x00000000800000a0       0x24 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+                0x00000000800000a0                __pic32_icache_size
+                0x00000000800000a4                __pic32_icache_linesize
+                0x00000000800000a8                __pic32_icache_ways
+                0x00000000800000ac                __pic32_dcache_size
+                0x00000000800000b0                __pic32_dcache_linesize
+                0x00000000800000b4                __pic32_dcache_ways
+                0x00000000800000b8                __pic32_scache_size
+                0x00000000800000bc                __pic32_scache_linesize
+                0x00000000800000c0                __pic32_scache_ways
+                0x00000000800000c4                . = ALIGN (0x4)
+                0x00000000800000c4                _sdata_end = .
+
+.lit8
+ *(.lit8)
+
+.lit4
+ *(.lit4)
+                0x00000000800000c4                . = ALIGN (0x4)
+                0x00000000800000c4                _data_end = .
+                0x00000000800000c4                _bss_begin = .
+
+.sbss           0x00000000800000c4      0x15c
+                0x00000000800000c4                _sbss_begin = .
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ *fill*         0x00000000800000c4        0x4 
+ .sbss          0x00000000800000c8      0x156 build/default/production/newmain.o
+ *(.scommon)
+                0x000000008000021e                _sbss_end = .
+                0x0000000080000220                . = ALIGN (0x4)
+ *fill*         0x000000008000021e        0x2 
+
+.bss            0x0000000080000220      0x248
+ *(.dynbss)
+ *(COMMON)
+ COMMON         0x0000000080000220      0x246 build/default/production/newmain.o
+                0x0000000080000220                buffer
+                0x0000000080000424                buff2
+                0x0000000080000434                Filename_Table
+                0x0000000080000468                . = ALIGN ((. != 0x0)?0x4:0x1)
+ *fill*         0x0000000080000466        0x2 
+                0x0000000080000468                . = ALIGN (0x4)
+                0x0000000080000468                _end = .
+                0x0000000080000468                _bss_end = .
+                0x0000000000080000                _bmxdudba_address = LENGTH (kseg0_data_mem)
+                0x0000000000080000                _bmxdupba_address = LENGTH (kseg0_data_mem)
+
+/DISCARD/
+ *(.pdr)
+ *(.rel.dyn)
+ *(.note.GNU-stack)
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+ *(.discard)
+
+.gptab.sdata
+ *(.gptab.data)
+ *(.gptab.sdata)
+
+.gptab.sbss
+ *(.gptab.bss)
+ *(.gptab.sbss)
+
+.mdebug.abi32   0x0000000000000000        0x0
+ *(.mdebug.abi32)
+ .mdebug.abi32  0x0000000000000000        0x0 build/default/production/newmain.o
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .mdebug.abi32  0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.mdebug.abiN32
+ *(.mdebug.abiN32)
+
+.mdebug.abi64
+ *(.mdebug.abi64)
+
+.mdebug.abiO64
+ *(.mdebug.abiO64)
+
+.mdebug.eabi32
+ *(.mdebug.eabi32)
+
+.mdebug.eabi64
+ *(.mdebug.eabi64)
+
+.gcc_compiled_long32
+ *(.gcc_compiled_long32)
+
+.gcc_compiled_long64
+ *(.gcc_compiled_long64)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x2b
+ *(.comment)
+ .comment       0x0000000000000000       0x2b build/default/production/newmain.o
+                                         0x2c (size before relaxing)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .comment       0x000000000000002b       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug
+ *.elf(.debug)
+ *(.debug)
+
+.line
+ *.elf(.line)
+ *(.line)
+
+.debug_srcinfo
+ *.elf(.debug_srcinfo)
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *.elf(.debug_sfnames)
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x180
+ *.elf(.debug_aranges)
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 build/default/production/newmain.o
+ .debug_aranges
+                0x0000000000000020       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x0000000000000040       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_aranges
+                0x0000000000000060       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_aranges
+                0x0000000000000080       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_aranges
+                0x00000000000000a0       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_aranges
+                0x00000000000000c0       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_aranges
+                0x00000000000000e0       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_aranges
+                0x0000000000000100       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_aranges
+                0x0000000000000120       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_aranges
+                0x0000000000000140       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_aranges
+                0x0000000000000160       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_pubnames
+ *.elf(.debug_pubnames)
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000    0x10138
+ *.elf(.debug_info .gnu.linkonce.wi.*)
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000     0xf607 build/default/production/newmain.o
+ .debug_info    0x000000000000f607      0x6ca c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_info    0x000000000000fcd1       0x41 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_info    0x000000000000fd12       0x3f c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_info    0x000000000000fd51       0x3f c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_info    0x000000000000fd90       0x40 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_info    0x000000000000fdd0       0x41 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_info    0x000000000000fe11       0x41 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_info    0x000000000000fe52       0x41 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_info    0x000000000000fe93       0xf7 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_info    0x000000000000ff8a       0xee c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_info    0x0000000000010078       0xc0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_abbrev   0x0000000000000000      0xaae
+ *.elf(.debug_abbrev)
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x601 build/default/production/newmain.o
+ .debug_abbrev  0x0000000000000601      0x184 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x0000000000000785       0x31 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_abbrev  0x00000000000007b6       0x2e c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_abbrev  0x00000000000007e4       0x2e c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_abbrev  0x0000000000000812       0x31 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_abbrev  0x0000000000000843       0x31 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_abbrev  0x0000000000000874       0x31 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_abbrev  0x00000000000008a5       0x31 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_abbrev  0x00000000000008d6       0xaa c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_abbrev  0x0000000000000980       0x9d c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_abbrev  0x0000000000000a1d       0x91 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_line     0x0000000000000000     0x9bca
+ *.elf(.debug_line)
+ *(.debug_line)
+ .debug_line    0x0000000000000000     0x8fee build/default/production/newmain.o
+ .debug_line    0x0000000000008fee      0x2d8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_line    0x00000000000092c6       0xc9 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_line    0x000000000000938f       0xa5 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_line    0x0000000000009434       0xa9 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_line    0x00000000000094dd       0xc8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_line    0x00000000000095a5       0xc7 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_line    0x000000000000966c       0xc9 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_line    0x0000000000009735       0xd1 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_line    0x0000000000009806      0x139 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_line    0x000000000000993f      0x15e c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_line    0x0000000000009a9d      0x12d c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_frame    0x0000000000000000     0x3a78
+ *.elf(.debug_frame)
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000     0x38e8 build/default/production/newmain.o
+ .debug_frame   0x00000000000038e8       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_frame   0x0000000000003908       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_frame   0x0000000000003934       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_frame   0x0000000000003954       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_frame   0x0000000000003974       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_frame   0x0000000000003994       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_frame   0x00000000000039c0       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_frame   0x00000000000039ec       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_frame   0x0000000000003a18       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_frame   0x0000000000003a38       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_frame   0x0000000000003a58       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_str      0x0000000000000000     0x78e5
+ *.elf(.debug_str)
+ *(.debug_str)
+ .debug_str     0x0000000000000000     0x5439 build/default/production/newmain.o
+ .debug_str     0x0000000000005439      0x3e4 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_str     0x000000000000581d      0x364 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_str     0x0000000000005b81      0x33e c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_str     0x0000000000005ebf      0x346 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_str     0x0000000000006205      0x358 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_str     0x000000000000655d      0x360 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_str     0x00000000000068bd      0x364 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_str     0x0000000000006c21      0x374 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_str     0x0000000000006f95      0x31f c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_str     0x00000000000072b4      0x326 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_str     0x00000000000075da      0x30b c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_loc      0x0000000000000000      0xd43
+ *.elf(.debug_loc)
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000      0x9f5 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_loc     0x00000000000009f5       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_loc     0x0000000000000a21       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_loc     0x0000000000000a4d       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_loc     0x0000000000000a79       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_loc     0x0000000000000aa5       0xd6 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_loc     0x0000000000000b7b      0x112 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_loc     0x0000000000000c8d       0xb6 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.debug_macinfo
+ *.elf(.debug_macinfo)
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *.elf(.debug_weaknames)
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *.elf(.debug_funcnames)
+ *(.debug_funcnames)
+
+.debug_typenames
+ *.elf(.debug_typenames)
+ *(.debug_typenames)
+
+.debug_varnames
+ *.elf(.debug_varnames)
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *.elf(.debug_pubtypes)
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x1f0
+ *.elf(.debug_ranges)
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x78 build/default/production/newmain.o
+ .debug_ranges  0x0000000000000078       0xd8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x0000000000000150       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_ranges  0x0000000000000160       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .debug_ranges  0x0000000000000170       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .debug_ranges  0x0000000000000180       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .debug_ranges  0x0000000000000190       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .debug_ranges  0x00000000000001a0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .debug_ranges  0x00000000000001b0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .debug_ranges  0x00000000000001c0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .debug_ranges  0x00000000000001d0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .debug_ranges  0x00000000000001e0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.gnu.attributes
+                0x0000000000000000       0x10
+ *(.gnu.attributes)
+ .gnu.attributes
+                0x0000000000000000       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+ .gnu.attributes
+                0x0000000000000010       0x10 build/default/production/newmain.o
+ .gnu.attributes
+                0x0000000000000020       0x10 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+ .gnu.attributes
+                0x0000000000000030       0x10 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+ .gnu.attributes
+                0x0000000000000040       0x10 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+ .gnu.attributes
+                0x0000000000000050       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+ .gnu.attributes
+                0x0000000000000060       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+ .gnu.attributes
+                0x0000000000000070       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+ .gnu.attributes
+                0x0000000000000080       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+ .gnu.attributes
+                0x0000000000000090       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+ .gnu.attributes
+                0x00000000000000a0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+ .gnu.attributes
+                0x00000000000000b0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+ .gnu.attributes
+                0x00000000000000c0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+ .gnu.attributes
+                0x00000000000000d0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+ .gnu.attributes
+                0x00000000000000e0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+ .gnu.attributes
+                0x00000000000000f0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+ .gnu.attributes
+                0x0000000000000100       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+ .gnu.attributes
+                0x0000000000000110       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+ .gnu.attributes
+                0x0000000000000120       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+ .gnu.attributes
+                0x0000000000000130       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+ .gnu.attributes
+                0x0000000000000140       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+ .gnu.attributes
+                0x0000000000000150       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+ .gnu.attributes
+                0x0000000000000160       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+ .gnu.attributes
+                0x0000000000000170       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+ .gnu.attributes
+                0x0000000000000180       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+ .gnu.attributes
+                0x0000000000000190       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+ .gnu.attributes
+                0x00000000000001a0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+ .gnu.attributes
+                0x00000000000001b0       0x10 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+                0x000000009d000000                PROVIDE (__pic32_init_cache_program_base_addr = 0x9d000000)
+                0x0000000080000000                PROVIDE (__pic32_init_cache_data_base_addr = 0x80000000)
+                0x00000000d0000000                PROVIDE (__pic32_init_sqi_kseg2_virtual_base_addr = 0xd0000000)
+                0x0000000030000000                PROVIDE (__pic32_init_sqi_kseg2_physical_base_addr = 0x30000000)
+                0x000000000000001f                PROVIDE (__pic32_init_sqi_kseg2_entrylo0_bitset = 0x1f)
+                0x00000000d0000000                __pic32_tlb_0_entryhi = __pic32_init_sqi_kseg2_virtual_base_addr
+                0x0000000000c0001f                __pic32_tlb_0_entrylo0 = ((__pic32_init_sqi_kseg2_physical_base_addr >> 0x6) | __pic32_init_sqi_kseg2_entrylo0_bitset)
+                0x0000000000c4001f                __pic32_tlb_0_entrylo1 = (__pic32_tlb_0_entrylo0 | ((__pic32_init_sqi_kseg2_physical_base_addr + 0x1000000) >> 0x6))
+                0x00000000d2000000                __pic32_tlb_1_entryhi = (__pic32_init_sqi_kseg2_virtual_base_addr + 0x2000000)
+                0x0000000000c8001f                __pic32_tlb_1_entrylo0 = (((__pic32_init_sqi_kseg2_physical_base_addr + 0x2000000) >> 0x6) | __pic32_init_sqi_kseg2_entrylo0_bitset)
+                0x0000000000cc001f                __pic32_tlb_1_entrylo1 = (__pic32_tlb_1_entrylo0 | 0x40000)
+                0x00000000f0000000                PROVIDE (__pic32_init_sqi_kseg3_virtual_base_addr = 0xf0000000)
+                0x0000000030000000                PROVIDE (__pic32_init_sqi_kseg3_physical_base_addr = 0x30000000)
+                0x0000000000000017                PROVIDE (__pic32_init_sqi_kseg3_entrylo0_bitset = 0x17)
+                0x00000000f0000000                __pic32_tlb_2_entryhi = __pic32_init_sqi_kseg3_virtual_base_addr
+                0x0000000000c00017                __pic32_tlb_2_entrylo0 = ((__pic32_init_sqi_kseg3_physical_base_addr >> 0x6) | __pic32_init_sqi_kseg3_entrylo0_bitset)
+                0x0000000000c40017                __pic32_tlb_2_entrylo1 = (__pic32_tlb_2_entrylo0 | ((__pic32_init_sqi_kseg3_physical_base_addr + 0x1000000) >> 0x6))
+                0x00000000f2000000                __pic32_tlb_3_entryhi = (__pic32_init_sqi_kseg3_virtual_base_addr + 0x2000000)
+                0x0000000000c80017                __pic32_tlb_3_entrylo0 = (((__pic32_init_sqi_kseg3_physical_base_addr + 0x2000000) >> 0x6) | __pic32_init_sqi_kseg3_entrylo0_bitset)
+                0x0000000000cc0017                __pic32_tlb_3_entrylo1 = (__pic32_tlb_3_entrylo0 | 0x40000)
+                0x00000000c0000000                PROVIDE (__pic32_init_ebi_kseg2_virtual_base_addr = 0xc0000000)
+                0x0000000020000000                PROVIDE (__pic32_init_ebi_kseg2_physical_base_addr = 0x20000000)
+                0x000000000000001f                PROVIDE (__pic32_init_ebi_kseg2_entrylo0_bitset = 0x1f)
+                0x00000000c0000000                __pic32_tlb_4_entryhi = __pic32_init_ebi_kseg2_virtual_base_addr
+                0x000000000080001f                __pic32_tlb_4_entrylo0 = ((__pic32_init_ebi_kseg2_physical_base_addr >> 0x6) | __pic32_init_ebi_kseg2_entrylo0_bitset)
+                0x000000000084001f                __pic32_tlb_4_entrylo1 = (__pic32_tlb_4_entrylo0 | ((__pic32_init_ebi_kseg2_physical_base_addr + 0x1000000) >> 0x6))
+                0x00000000c2000000                __pic32_tlb_5_entryhi = (__pic32_init_ebi_kseg2_virtual_base_addr + 0x2000000)
+                0x000000000088001f                __pic32_tlb_5_entrylo0 = (((__pic32_init_ebi_kseg2_physical_base_addr + 0x2000000) >> 0x6) | __pic32_init_ebi_kseg2_entrylo0_bitset)
+                0x00000000008c001f                __pic32_tlb_5_entrylo1 = (__pic32_tlb_5_entrylo0 | 0x40000)
+                0x00000000e0000000                PROVIDE (__pic32_init_ebi_kseg3_virtual_base_addr = 0xe0000000)
+                0x0000000020000000                PROVIDE (__pic32_init_ebi_kseg3_physical_base_addr = 0x20000000)
+                0x0000000000000017                PROVIDE (__pic32_init_ebi_kseg3_entrylo0_bitset = 0x17)
+                0x00000000e0000000                __pic32_tlb_6_entryhi = __pic32_init_ebi_kseg3_virtual_base_addr
+                0x0000000000800017                __pic32_tlb_6_entrylo0 = ((__pic32_init_ebi_kseg3_physical_base_addr >> 0x6) | __pic32_init_ebi_kseg3_entrylo0_bitset)
+                0x0000000000840017                __pic32_tlb_6_entrylo1 = (__pic32_tlb_6_entrylo0 | ((__pic32_init_ebi_kseg3_physical_base_addr + 0x1000000) >> 0x6))
+                0x00000000e2000000                __pic32_tlb_7_entryhi = (__pic32_init_ebi_kseg3_virtual_base_addr + 0x2000000)
+                0x0000000000880017                __pic32_tlb_7_entrylo0 = (((__pic32_init_ebi_kseg3_physical_base_addr + 0x2000000) >> 0x6) | __pic32_init_ebi_kseg3_entrylo0_bitset)
+                0x00000000008c0017                __pic32_tlb_7_entrylo1 = (__pic32_tlb_7_entrylo0 | 0x40000)
+
+.tlb_init_values
+                0x00000000bfc006c8       0x60
+                0x00000000bfc006c8                . = ALIGN (0x4)
+                0x00000000bfc006c8                __pic32_tlb_init_values_begin = ABSOLUTE (.)
+                0x00000000bfc006c8        0x4 LONG 0xd0000000 __pic32_tlb_0_entryhi
+                0x00000000bfc006cc        0x4 LONG 0xc0001f __pic32_tlb_0_entrylo0
+                0x00000000bfc006d0        0x4 LONG 0xc4001f __pic32_tlb_0_entrylo1
+                0x00000000bfc006d4        0x4 LONG 0xd2000000 __pic32_tlb_1_entryhi
+                0x00000000bfc006d8        0x4 LONG 0xc8001f __pic32_tlb_1_entrylo0
+                0x00000000bfc006dc        0x4 LONG 0xcc001f __pic32_tlb_1_entrylo1
+                0x00000000bfc006e0        0x4 LONG 0xf0000000 __pic32_tlb_2_entryhi
+                0x00000000bfc006e4        0x4 LONG 0xc00017 __pic32_tlb_2_entrylo0
+                0x00000000bfc006e8        0x4 LONG 0xc40017 __pic32_tlb_2_entrylo1
+                0x00000000bfc006ec        0x4 LONG 0xf2000000 __pic32_tlb_3_entryhi
+                0x00000000bfc006f0        0x4 LONG 0xc80017 __pic32_tlb_3_entrylo0
+                0x00000000bfc006f4        0x4 LONG 0xcc0017 __pic32_tlb_3_entrylo1
+                0x00000000bfc006f8        0x4 LONG 0xc0000000 __pic32_tlb_4_entryhi
+                0x00000000bfc006fc        0x4 LONG 0x80001f __pic32_tlb_4_entrylo0
+                0x00000000bfc00700        0x4 LONG 0x84001f __pic32_tlb_4_entrylo1
+                0x00000000bfc00704        0x4 LONG 0xc2000000 __pic32_tlb_5_entryhi
+                0x00000000bfc00708        0x4 LONG 0x88001f __pic32_tlb_5_entrylo0
+                0x00000000bfc0070c        0x4 LONG 0x8c001f __pic32_tlb_5_entrylo1
+                0x00000000bfc00710        0x4 LONG 0xe0000000 __pic32_tlb_6_entryhi
+                0x00000000bfc00714        0x4 LONG 0x800017 __pic32_tlb_6_entrylo0
+                0x00000000bfc00718        0x4 LONG 0x840017 __pic32_tlb_6_entrylo1
+                0x00000000bfc0071c        0x4 LONG 0xe2000000 __pic32_tlb_7_entryhi
+                0x00000000bfc00720        0x4 LONG 0x880017 __pic32_tlb_7_entrylo0
+                0x00000000bfc00724        0x4 LONG 0x8c0017 __pic32_tlb_7_entrylo1
+                0x00000000bfc00728                __pic32_tlb_init_values_end = ABSOLUTE (.)
+                0x00000000bfc006d0                __pic32_tlb_init_values_count = 0x8
+OUTPUT(dist/default/production/PIC32.X.production.elf elf32-tradlittlemips)
+LOAD data_init
+LOAD stack
+
+.reginfo        0x0000000000000000       0x18
+ .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+
+.stack          0x0000000080078f80      0x400
+ .stack         0x0000000080078f80      0x400 stack
+
+.__vector_offset_BF810540_data
+                0x00000000bf810540      0x178
+ .__vector_offset_BF810540_data
+                0x00000000bf810540      0x178 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810740_data
+                0x00000000bf810740       0xfc
+ .__vector_offset_BF810740_data
+                0x00000000bf810740       0xfc c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF8106F4_data
+                0x00000000bf8106f4       0x40
+ .__vector_offset_BF8106F4_data
+                0x00000000bf8106f4       0x40 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF8106D8_data
+                0x00000000bf8106d8       0x18
+ .__vector_offset_BF8106D8_data
+                0x00000000bf8106d8       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810874_data
+                0x00000000bf810874       0x18
+ .__vector_offset_BF810874_data
+                0x00000000bf810874       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810858_data
+                0x00000000bf810858       0x14
+ .__vector_offset_BF810858_data
+                0x00000000bf810858       0x14 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810840_data
+                0x00000000bf810840        0xc
+ .__vector_offset_BF810840_data
+                0x00000000bf810840        0xc c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810850_data
+                0x00000000bf810850        0x4
+ .__vector_offset_BF810850_data
+                0x00000000bf810850        0x4 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.__vector_offset_BF810894_data
+                0x00000000bf810894        0x4
+ .__vector_offset_BF810894_data
+                0x00000000bf810894        0x4 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.COHERENTBSS$   0x00000000a0000470     0x7200
+ .COHERENTBSS$  0x00000000a0000470     0x6000 build/default/production/newmain.o
+ .bss.g_touch_cal_rowbuf
+                0x00000000a0006470      0x800 build/default/production/newmain.o
+ .bss.g_touch_cal_rowbuf2
+                0x00000000a0006c70      0x800 build/default/production/newmain.o
+ .bss.g_usbh_dma_rx_pkt
+                0x00000000a0007470      0x200 build/default/production/newmain.o
+
+.data%z1        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+
+.data%z2        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+
+.data%z3        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.data%z4        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.data%z5        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+
+.data%z6        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+
+.data%z7        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+
+.data%z8        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+
+.data%z9        0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+
+.data%z10       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+
+.data%z11       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+
+.data%z12       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+
+.data%z13       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+
+.data%z14       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+
+.data%z15       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+
+.data%z16       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+
+.data%z17       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+
+.data%z18       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+
+.data%z19       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+
+.data%z20       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+
+.data%z21       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+
+.data%z22       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+
+.data%z23       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+
+.data%z24       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+
+.data%z25       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+
+.data%z26       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.data%z27       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 build/default/production/newmain.o
+
+.data%z28       0x0000000000000000        0x0
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+
+.bss            0x0000000080007670    0x708f0
+ .bss           0x0000000080007670    0x708f0 build/default/production/newmain.o
+
+.bss%z29        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+
+.bss%z30        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+
+.bss%z31        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.bss%z32        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.bss%z33        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+
+.bss%z34        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+
+.bss%z35        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+
+.bss%z36        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+
+.bss%z37        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+
+.bss%z38        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+
+.bss%z39        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+
+.bss%z40        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+
+.bss%z41        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+
+.bss%z42        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+
+.bss%z43        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+
+.bss%z44        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+
+.bss%z45        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+
+.bss%z46        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+
+.bss%z47        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+
+.bss%z48        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+
+.bss%z49        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+
+.bss%z50        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+
+.bss%z51        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+
+.bss%z52        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+
+.bss%z53        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+
+.bss%z54        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.bss%z55        0x0000000000000000        0x0
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+
+._debug_exception
+                0x00000000bfc00480       0x2c
+ ._debug_exception
+                0x00000000bfc00480       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+                0x00000000bfc00480                __DbgExecReturn
+
+.text           0x000000009d000250    0x26bb8
+ .text          0x000000009d000250    0x26bb8 build/default/production/newmain.o
+                0x000000009d0003a8                InitPorts
+                0x000000009d00053c                Init_Spi
+                0x000000009d0006f8                WriteSPI3
+                0x000000009d000754                WriteSPI
+                0x000000009d0007b0                ReadSPI
+                0x000000009d0007ec                WriteSPI2
+                0x000000009d000848                ReadSPI2
+                0x000000009d001f40                BLACKicon
+                0x000000009d001fec                Foldericon
+                0x000000009d0020fc                AVIicon
+                0x000000009d0022ac                JPEGicon
+                0x000000009d0023bc                BMPicon
+                0x000000009d006a44                USBH_Service
+                0x000000009d006ac0                USBH_IsReady
+                0x000000009d006ae8                USBH_LastError
+                0x000000009d006b14                SDcard_init
+                0x000000009d006da8                Read_Buffers
+                0x000000009d007080                Read_Buffer
+                0x000000009d00b67c                Init_FileSystem
+                0x000000009d00b74c                FS_Get_RootId
+                0x000000009d00b7dc                FS_Open_DirectoryById
+                0x000000009d00bb60                FS_Get_Entry_Type
+                0x000000009d00be24                FS_Get_Entry_Name
+                0x000000009d00beb4                FS_Get_Entry_Size
+                0x000000009d00bf28                FS_Get_Entry_Id
+                0x000000009d00bfa4                FS_Open_File_By_Index
+                0x000000009d00c034                FS_Get_CurrentFile_Size
+                0x000000009d00c060                FS_Read_CurrentFile_Byte
+                0x000000009d00c294                FS_Get_Type_Name
+                0x000000009d00c358                FS_Get_Type
+                0x000000009d00c37c                SetMode320x240
+                0x000000009d00c3b8                SetMode640x480
+                0x000000009d00c3f4                JPEG_Mode320
+                0x000000009d00c430                JPEG_Mode640
+                0x000000009d00e5dc                jd_prepare
+                0x000000009d00efec                jd_decomp
+                0x000000009d00f524                JPEG_Display_CurrentFile
+                0x000000009d016494                MOD_Timer3_ISR
+                0x000000009d01e690                mp3dec_init
+                0x000000009d01e6c0                mp3dec_decode_frame
+                0x000000009d02688c                main
+
+.rodata         0x000000009d026e08    0x13af8
+ .rodata        0x000000009d026e08    0x13af8 build/default/production/newmain.o
+                0x000000009d026e08                Tahoma44x50
+                0x000000009d02ed50                Tahoma33x35
+                0x000000009d0334bc                Times_New_Roman16x16
+                0x000000009d0348ec                jpeg
+                0x000000009d03503c                bmp
+                0x000000009d03578c                folder1
+                0x000000009d035edc                avi_icon_bmp
+
+.dinit          0x000000009d03a900      0x4b0
+ .dinit         0x000000009d03a900      0x4b0 data_init
+
+.text           0x000000009d03adb0      0x3bc
+ .text          0x000000009d03adb0      0x3bc c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a(_udivdi3.o)
+                0x000000009d03adb0                __udivdi3
+
+.text.general_exception
+                0x000000009d000010       0xdc
+ .text.general_exception
+                0x000000009d000010       0xdc c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+                0x000000009d000010                _general_exception_context
+
+.text._cache_err_exception_context
+                0x000000009d03b16c       0xd8
+ .text._cache_err_exception_context
+                0x000000009d03b16c       0xd8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+                0x000000009d03b16c                _cache_err_exception_context
+
+.text.simple_tlb_refill_context
+                0x000000009d03b244       0xd8
+ .text.simple_tlb_refill_context
+                0x000000009d03b244       0xd8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+                0x000000009d03b244                _simple_tlb_refill_exception_context
+
+.tlb.__pic32_tlb_init_ebi_sqi
+                0x000000009d03b31c       0xbc
+ .tlb.__pic32_tlb_init_ebi_sqi
+                0x000000009d03b31c       0xbc c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+                0x000000009d03b31c                __pic32_tlb_init_ebi_sqi
+
+.text           0x000000009d03b3d8       0x7c
+ .text          0x000000009d03b3d8       0x7c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+                0x000000009d03b3d8                __dinit_copy_val_data
+                0x000000009d03b3d8                __dinit_decompress
+                0x000000009d03b3d8                __dinit_copy_emb
+                0x000000009d03b3e0                __pic32_data_init
+
+.text.memmove   0x000000009d000110       0x68
+ .text.memmove  0x000000009d000110       0x68 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+                0x000000009d000110                memmove
+
+.text.main_entry
+                0x000000009d000190       0x54
+ .text.main_entry
+                0x000000009d000190       0x54 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+                0x000000009d0001c4                __crt0_exit
+
+.text._bootstrap_exception_handler
+                0x000000009d03b454       0x48
+ .text._bootstrap_exception_handler
+                0x000000009d03b454       0x48 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+                0x000000009d03b454                _bootstrap_exception_handler
+
+.text._general_exception_handler
+                0x000000009d03b49c       0x48
+ .text._general_exception_handler
+                0x000000009d03b49c       0x48 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+                0x000000009d03b49c                _general_exception_handler
+
+.text._cache_err_exception_handler
+                0x000000009d03b4e4       0x48
+ .text._cache_err_exception_handler
+                0x000000009d03b4e4       0x48 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+                0x000000009d03b4e4                _cache_err_exception_handler
+
+.text._simple_tlb_refill_exception_handler
+                0x000000009d03b52c       0x48
+ .text._simple_tlb_refill_exception_handler
+                0x000000009d03b52c       0x48 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+                0x000000009d03b52c                _simple_tlb_refill_exception_handler
+
+.text           0x000000009d03b574       0x44
+ .text          0x000000009d03b574       0x44 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
+                0x000000009d03b574                __pic32_software_reset
+
+.text.memcpy    0x000000009d03b5b8       0x2c
+ .text.memcpy   0x000000009d03b5b8       0x2c c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+                0x000000009d03b5b8                memcpy
+
+.text.memset    0x000000009d03b5e4       0x28
+ .text.memset   0x000000009d03b5e4       0x28 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+                0x000000009d03b5e4                memset
+
+.text           0x000000009d03b60c       0x20
+ .text          0x000000009d03b60c       0x20 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_copy.o)
+                0x000000009d03b60c                __dinit_copy
+                0x000000009d03b60c                __dinit_copy_needed
+
+.MIPS.abiflags  0x000000009d0001e8       0x18
+ .MIPS.abiflags
+                0x000000009d0001e8       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
+
+.text           0x000000009d03b62c       0x30
+ .text          0x000000009d03b62c       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
+                0x000000009d03b62c                _nmi_handler
+ .text          0x000000009d03b644       0x18 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_clear.o)
+                0x000000009d03b644                __dinit_clear_needed
+                0x000000009d03b644                __dinit_clear
+
+.rodata         0x000000009d0000ec       0x14
+ .rodata        0x000000009d0000ec       0x14 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
+
+.text._on_reset
+                0x000000009d000178        0x8
+ .text._on_reset
+                0x000000009d000178        0x8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+                0x000000009d000178                _on_reset
+
+.text._on_bootstrap
+                0x000000009d03b65c        0x8
+ .text._on_bootstrap
+                0x000000009d03b65c        0x8 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+                0x000000009d03b65c                _on_bootstrap
+
+.text%z56       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\vector_offset_init.o
+
+.text%z57       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memset.o)
+
+.text%z58       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memmove.o)
+
+.text%z59       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libc-size-musl.a(memcpy.o)
+
+.text%z60       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-simple-tlb-refill-exception-handler.o)
+
+.text%z61       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
+
+.text%z62       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
+
+.text%z63       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
+
+.text%z64       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
+
+.text%z65       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
+
+.text%z66       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
+
+.text%z67       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
+
+.text%z68       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
+
+.text%z69       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
+
+.text%z70       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
+
+.text%z71       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
+
+.text%z72       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/./proc/32MZ2048EFM100\default_isr_vectors.o
+
+.text%z73       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccU3eavK.o
+
+.text%z74       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\cc2D3qVL.o
+
+.text%z75       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 C:\Users\DR\AppData\Local\Temp\ccmGlvQ0.o
+
+.text%z76       0x0000000000000000        0x0
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\debug-exception-return.o
